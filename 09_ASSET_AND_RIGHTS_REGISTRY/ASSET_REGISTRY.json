@@ -1,8 +1,8 @@
 {
   "schema_version": "3.0.0",
-  "generated_at_utc": "2026-11-28T14:35:26Z",
-  "total_assets": 429,
-  "total_bytes": 183324629,
+  "generated_at_utc": "2026-11-30T12:02:59Z",
+  "total_assets": 430,
+  "total_bytes": 183344603,
   "excluded_self_generated": [
     "09_ASSET_AND_RIGHTS_REGISTRY/ASSET_INDEX.csv",
     "09_ASSET_AND_RIGHTS_REGISTRY/ASSET_REGISTRY.csv",
@@ -229,8 +229,8 @@
       "path": "02_WORKFLOWS/FIKRA_CHANNEL_WORKFLOW.md",
       "name": "FIKRA_CHANNEL_WORKFLOW.md",
       "extension": ".md",
-      "size_bytes": 6191,
-      "sha256": "2654f40184076f167f77046bafbe1bc0df31af80d41578a27a019a8b26edbc68",
+      "size_bytes": 6961,
+      "sha256": "2ab5447048e7febc16295585dbcb2e4d42ad79cce91aeba85db43ce815a47b08",
       "category": "system_core",
       "usage_type": "agent_governance",
       "rights_status": "Internal/Core",
@@ -5456,8 +5456,8 @@
       "path": "10_QA_AND_TESTING/TEST_RESULTS.md",
       "name": "TEST_RESULTS.md",
       "extension": ".md",
-      "size_bytes": 4244,
-      "sha256": "85da2153b3def8ca7bfd93477b88fc63bb792baa5e003ebed38e7866fc323181",
+      "size_bytes": 1210,
+      "sha256": "54050b8582b8509337bf1068828d6d87002ea47b81c303e84b6b7ad41803ba56",
       "category": "governance_qa",
       "usage_type": "audit_and_registry",
       "rights_status": "Internal/Governance",
@@ -5918,6 +5918,21 @@
     },
     {
       "asset_id": "AST-0375",
+      "path": "SKILL.md",
+      "name": "SKILL.md",
+      "extension": ".md",
+      "size_bytes": 18704,
+      "sha256": "32d3f6c0f4e76c540ddc79f0e84a3810b31b12d242a3a66fb3a54c6bda26b9d1",
+      "category": "root_documentation",
+      "usage_type": "agent_entrypoint",
+      "rights_status": "Internal/Open-Source",
+      "style_ids": [],
+      "logo_ids": [],
+      "ref_ids": [],
+      "verified": true
+    },
+    {
+      "asset_id": "AST-0376",
       "path": "SKILLS_AUDIT.md",
       "name": "SKILLS_AUDIT.md",
       "extension": ".md",
@@ -5932,7 +5947,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0376",
+      "asset_id": "AST-0377",
       "path": "TEST_RESULTS.md",
       "name": "TEST_RESULTS.md",
       "extension": ".md",
@@ -5947,7 +5962,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0377",
+      "asset_id": "AST-0378",
       "path": "TEST_STRATEGY.md",
       "name": "TEST_STRATEGY.md",
       "extension": ".md",
@@ -5962,7 +5977,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0378",
+      "asset_id": "AST-0379",
       "path": "V3_6_MIGRATION_AND_COMPATIBILITY.md",
       "name": "V3_6_MIGRATION_AND_COMPATIBILITY.md",
       "extension": ".md",
@@ -5977,7 +5992,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0379",
+      "asset_id": "AST-0380",
       "path": "V3_6_QUALITY_EVOLUTION_REPORT.md",
       "name": "V3_6_QUALITY_EVOLUTION_REPORT.md",
       "extension": ".md",
@@ -5992,7 +6007,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0380",
+      "asset_id": "AST-0381",
       "path": "V3_ARCHITECTURE.md",
       "name": "V3_ARCHITECTURE.md",
       "extension": ".md",
@@ -6007,7 +6022,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0381",
+      "asset_id": "AST-0382",
       "path": "V3_DEVELOPMENT_PLAN.md",
       "name": "V3_DEVELOPMENT_PLAN.md",
       "extension": ".md",
@@ -6022,7 +6037,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0382",
+      "asset_id": "AST-0383",
       "path": "V3_READINESS_REPORT.md",
       "name": "V3_READINESS_REPORT.md",
       "extension": ".md",
@@ -6037,7 +6052,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0383",
+      "asset_id": "AST-0384",
       "path": "archive/baseline_manifests/v1_audit_sha256_manifest.json",
       "name": "v1_audit_sha256_manifest.json",
       "extension": ".json",
@@ -6052,7 +6067,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0384",
+      "asset_id": "AST-0385",
       "path": "archive/baseline_manifests/v1_core_sha256_manifest.json",
       "name": "v1_core_sha256_manifest.json",
       "extension": ".json",
@@ -6067,7 +6082,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0385",
+      "asset_id": "AST-0386",
       "path": "archive/baseline_manifests/v1_to_v2_diff_summary.json",
       "name": "v1_to_v2_diff_summary.json",
       "extension": ".json",
@@ -6082,7 +6097,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0386",
+      "asset_id": "AST-0387",
       "path": "archive/baseline_manifests/v2_core_sha256_manifest.json",
       "name": "v2_core_sha256_manifest.json",
       "extension": ".json",
@@ -6097,7 +6112,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0387",
+      "asset_id": "AST-0388",
       "path": "archive/baseline_manifests/v2_pro_sha256_manifest.json",
       "name": "v2_pro_sha256_manifest.json",
       "extension": ".json",
@@ -6112,7 +6127,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0388",
+      "asset_id": "AST-0389",
       "path": "archive/baseline_manifests/v3_1_1_pre_v32_sha256.json",
       "name": "v3_1_1_pre_v32_sha256.json",
       "extension": ".json",
@@ -6127,7 +6142,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0389",
+      "asset_id": "AST-0390",
       "path": "archive/baseline_manifests/v3_2_0_pre_v33_sha256.json",
       "name": "v3_2_0_pre_v33_sha256.json",
       "extension": ".json",
@@ -6142,7 +6157,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0390",
+      "asset_id": "AST-0391",
       "path": "fikra_v3/__init__.py",
       "name": "__init__.py",
       "extension": ".py",
@@ -6157,7 +6172,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0391",
+      "asset_id": "AST-0392",
       "path": "fikra_v3/__main__.py",
       "name": "__main__.py",
       "extension": ".py",
@@ -6172,7 +6187,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0392",
+      "asset_id": "AST-0393",
       "path": "fikra_v3/approval_guard.py",
       "name": "approval_guard.py",
       "extension": ".py",
@@ -6187,7 +6202,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0393",
+      "asset_id": "AST-0394",
       "path": "fikra_v3/arabic_qa.py",
       "name": "arabic_qa.py",
       "extension": ".py",
@@ -6202,7 +6217,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0394",
+      "asset_id": "AST-0395",
       "path": "fikra_v3/asset_intelligence.py",
       "name": "asset_intelligence.py",
       "extension": ".py",
@@ -6217,7 +6232,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0395",
+      "asset_id": "AST-0396",
       "path": "fikra_v3/consistency_engine.py",
       "name": "consistency_engine.py",
       "extension": ".py",
@@ -6232,7 +6247,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0396",
+      "asset_id": "AST-0397",
       "path": "fikra_v3/context_loader.py",
       "name": "context_loader.py",
       "extension": ".py",
@@ -6247,7 +6262,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0397",
+      "asset_id": "AST-0398",
       "path": "fikra_v3/integrity_validator.py",
       "name": "integrity_validator.py",
       "extension": ".py",
@@ -6262,7 +6277,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0398",
+      "asset_id": "AST-0399",
       "path": "fikra_v3/knowledge_graph.py",
       "name": "knowledge_graph.py",
       "extension": ".py",
@@ -6277,7 +6292,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0399",
+      "asset_id": "AST-0400",
       "path": "fikra_v3/media_intelligence.py",
       "name": "media_intelligence.py",
       "extension": ".py",
@@ -6292,7 +6307,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0400",
+      "asset_id": "AST-0401",
       "path": "fikra_v3/model_adapter.py",
       "name": "model_adapter.py",
       "extension": ".py",
@@ -6307,7 +6322,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0401",
+      "asset_id": "AST-0402",
       "path": "fikra_v3/motion_craft.py",
       "name": "motion_craft.py",
       "extension": ".py",
@@ -6322,7 +6337,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0402",
+      "asset_id": "AST-0403",
       "path": "fikra_v3/multi_agent_review.py",
       "name": "multi_agent_review.py",
       "extension": ".py",
@@ -6337,7 +6352,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0403",
+      "asset_id": "AST-0404",
       "path": "fikra_v3/project_bootstrap.py",
       "name": "project_bootstrap.py",
       "extension": ".py",
@@ -6352,7 +6367,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0404",
+      "asset_id": "AST-0405",
       "path": "fikra_v3/project_state.py",
       "name": "project_state.py",
       "extension": ".py",
@@ -6367,7 +6382,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0405",
+      "asset_id": "AST-0406",
       "path": "fikra_v3/prompt_compiler.py",
       "name": "prompt_compiler.py",
       "extension": ".py",
@@ -6382,7 +6397,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0406",
+      "asset_id": "AST-0407",
       "path": "fikra_v3/quality_scorer.py",
       "name": "quality_scorer.py",
       "extension": ".py",
@@ -6397,7 +6412,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0407",
+      "asset_id": "AST-0408",
       "path": "fikra_v3/readiness_scorer.py",
       "name": "readiness_scorer.py",
       "extension": ".py",
@@ -6412,12 +6427,12 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0408",
+      "asset_id": "AST-0409",
       "path": "fikra_v3/regression_guard.py",
       "name": "regression_guard.py",
       "extension": ".py",
-      "size_bytes": 5484,
-      "sha256": "b5ac1efb13990a87ce12b8a4ef8f9cd3c1dc99de2203742bdfe65b091a47a27c",
+      "size_bytes": 5947,
+      "sha256": "5bd481769f1f095b219762386f90075987e8cfda59bf92b3c6164f9c96a22bd3",
       "category": "v3_runtime",
       "usage_type": "executable_engine",
       "rights_status": "Internal/MIT",
@@ -6427,7 +6442,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0409",
+      "asset_id": "AST-0410",
       "path": "fikra_v3/scene_schema.py",
       "name": "scene_schema.py",
       "extension": ".py",
@@ -6442,7 +6457,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0410",
+      "asset_id": "AST-0411",
       "path": "fikra_v3/sfx_synthesizer.py",
       "name": "sfx_synthesizer.py",
       "extension": ".py",
@@ -6457,7 +6472,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0411",
+      "asset_id": "AST-0412",
       "path": "fikra_v3/style_execution.py",
       "name": "style_execution.py",
       "extension": ".py",
@@ -6472,7 +6487,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0412",
+      "asset_id": "AST-0413",
       "path": "fikra_v3/style_recommender.py",
       "name": "style_recommender.py",
       "extension": ".py",
@@ -6487,7 +6502,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0413",
+      "asset_id": "AST-0414",
       "path": "fikra_v3/tiktok_retention.py",
       "name": "tiktok_retention.py",
       "extension": ".py",
@@ -6502,12 +6517,12 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0414",
+      "asset_id": "AST-0415",
       "path": "fikra_v3/visual_intelligence.py",
       "name": "visual_intelligence.py",
       "extension": ".py",
-      "size_bytes": 11264,
-      "sha256": "7650f35e7419f0bd771af7810798d07fd1c4efda49411de962738ef631222220",
+      "size_bytes": 12826,
+      "sha256": "fcef9895bdd22500ec20739ae207fea275e6cffc7da6546a595dc4df5f2a0f5d",
       "category": "v3_runtime",
       "usage_type": "executable_engine",
       "rights_status": "Internal/MIT",
@@ -6517,7 +6532,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0415",
+      "asset_id": "AST-0416",
       "path": "fikra_v3/visual_quality.py",
       "name": "visual_quality.py",
       "extension": ".py",
@@ -6532,7 +6547,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0416",
+      "asset_id": "AST-0417",
       "path": "tests/__init__.py",
       "name": "__init__.py",
       "extension": ".py",
@@ -6547,7 +6562,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0417",
+      "asset_id": "AST-0418",
       "path": "tests/test_arabic_qa.py",
       "name": "test_arabic_qa.py",
       "extension": ".py",
@@ -6562,7 +6577,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0418",
+      "asset_id": "AST-0419",
       "path": "tests/test_asset_and_graph.py",
       "name": "test_asset_and_graph.py",
       "extension": ".py",
@@ -6577,7 +6592,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0419",
+      "asset_id": "AST-0420",
       "path": "tests/test_context_and_modes.py",
       "name": "test_context_and_modes.py",
       "extension": ".py",
@@ -6592,7 +6607,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0420",
+      "asset_id": "AST-0421",
       "path": "tests/test_engines_and_regression.py",
       "name": "test_engines_and_regression.py",
       "extension": ".py",
@@ -6607,7 +6622,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0421",
+      "asset_id": "AST-0422",
       "path": "tests/test_media_intelligence.py",
       "name": "test_media_intelligence.py",
       "extension": ".py",
@@ -6622,7 +6637,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0422",
+      "asset_id": "AST-0423",
       "path": "tests/test_production_readiness_fixes.py",
       "name": "test_production_readiness_fixes.py",
       "extension": ".py",
@@ -6637,7 +6652,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0423",
+      "asset_id": "AST-0424",
       "path": "tests/test_state_approvals_prompt.py",
       "name": "test_state_approvals_prompt.py",
       "extension": ".py",
@@ -6652,7 +6667,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0424",
+      "asset_id": "AST-0425",
       "path": "tests/test_v31_upgrades.py",
       "name": "test_v31_upgrades.py",
       "extension": ".py",
@@ -6667,12 +6682,12 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0425",
+      "asset_id": "AST-0426",
       "path": "tests/test_v32_visual_intelligence.py",
       "name": "test_v32_visual_intelligence.py",
       "extension": ".py",
-      "size_bytes": 5534,
-      "sha256": "66505c65d15fbc7a3a1ddd226c9b8ec0461f468b52405f26b7ea3ec0055391bb",
+      "size_bytes": 7043,
+      "sha256": "f1e0bb215ac8bbce16f3771b1bd71ee42dbfe94c5f07bedebeda29dc60b902f0",
       "category": "qa_tests",
       "usage_type": "automated_verification",
       "rights_status": "Internal/MIT",
@@ -6682,7 +6697,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0426",
+      "asset_id": "AST-0427",
       "path": "tests/test_v33_creative_experience.py",
       "name": "test_v33_creative_experience.py",
       "extension": ".py",
@@ -6697,7 +6712,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0427",
+      "asset_id": "AST-0428",
       "path": "tests/test_v34_motion_craft.py",
       "name": "test_v34_motion_craft.py",
       "extension": ".py",
@@ -6712,7 +6727,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0428",
+      "asset_id": "AST-0429",
       "path": "tests/test_v35_upgrade.py",
       "name": "test_v35_upgrade.py",
       "extension": ".py",
@@ -6727,7 +6742,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0429",
+      "asset_id": "AST-0430",
       "path": "tests/test_v36_quality_evolution.py",
       "name": "test_v36_quality_evolution.py",
       "extension": ".py",

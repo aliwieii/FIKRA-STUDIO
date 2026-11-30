@@ -1,6 +1,7 @@
 import subprocess
 import tempfile
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 
 from fikra_v3 import MODES, repo_root
@@ -45,6 +46,34 @@ class TestV32VisualIntelligence(unittest.TestCase):
             self.assertTrue(sheet.exists())
             self.assertEqual(res["frames_extracted"], 6)
             self.assertGreater(sheet.stat().st_size, 5000)
+
+    def test_contact_sheet_retries_when_ffmpeg_returns_success_without_image(self):
+        with tempfile.TemporaryDirectory() as td:
+            td_p = Path(td)
+            mp4 = td_p / "short_gop.mp4"
+            sheet = td_p / "retry_sheet.png"
+            subprocess.run([
+                "ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
+                "-f", "lavfi", "-i", "testsrc2=size=640x360:duration=2:rate=30",
+                "-c:v", "libx264", "-g", "60", "-keyint_min", "60", "-pix_fmt", "yuv420p", str(mp4),
+            ], check=True)
+            real_run = subprocess.run
+            simulated = {"done": False}
+
+            def flaky_run(args, **kwargs):
+                if isinstance(args, list) and "-ss" in args:
+                    ts = float(args[args.index("-ss") + 1])
+                    if ts > 1.90 and not simulated["done"]:
+                        simulated["done"] = True
+                        return subprocess.CompletedProcess(args, 0, stdout="", stderr="")
+                return real_run(args, **kwargs)
+
+            with patch("fikra_v3.visual_intelligence.subprocess.run", side_effect=flaky_run):
+                result = extract_contact_sheet(mp4, sheet, ref_id="RETRY-TEST", num_frames=6)
+            self.assertTrue(simulated["done"])
+            self.assertTrue(sheet.exists())
+            self.assertEqual(result["frames_extracted"], 6)
+            self.assertTrue(any(sample["used_fallback"] for sample in result["samples"]))
 
     # Test C — 6-Criteria Weighted Style Selection & Comparison
     def test_c_weighted_style_comparison_caps_unverified(self):

@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import json
 import re
+import unittest
 from pathlib import Path
 from typing import Any
 
@@ -13,12 +14,22 @@ def run_regression_checks(root: Path | None = None) -> dict[str, Any]:
     r = repo_root(root)
     checks: dict[str, dict[str, Any]] = {}
 
-    # REG-001: TEST_RESULTS.md must not be stale V1.0 copy
+    # REG-001: test evidence must identify this release and current discovered suite size.
     tr = r / "10_QA_AND_TESTING/TEST_RESULTS.md"
     tr_txt = tr.read_text(encoding="utf-8", errors="ignore") if tr.exists() else ""
-    checks["REG-001_no_stale_v1_test_report"] = {
-        "pass": "V3.0" in tr_txt and "FIKRA STUDIO V1.0 — النسخة المكتملة" not in tr_txt,
+    try:
+        discovered_tests = unittest.defaultTestLoader.discover(str(r / "tests"), pattern="test*.py").countTestCases()
+    except Exception:
+        discovered_tests = -1
+    report_is_current = (
+        f"Version: {__import__('fikra_v3').__version__}" in tr_txt
+        and f"Test cases: {discovered_tests}" in tr_txt
+        and "FIKRA STUDIO V1.0 — النسخة المكتملة" not in tr_txt
+    )
+    checks["REG-001_current_test_report"] = {
+        "pass": discovered_tests > 0 and report_is_current,
         "file": "10_QA_AND_TESTING/TEST_RESULTS.md",
+        "discovered_test_cases": discovered_tests,
     }
 
     # REG-002: ArabicCaptionOverlay.tsx must NOT use .slice(0, maxWordsPerLine) truncation

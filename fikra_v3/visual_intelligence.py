@@ -102,24 +102,54 @@ def extract_contact_sheet(
     with tempfile.TemporaryDirectory() as td:
         td_p = Path(td)
         thumbs = []
-        for idx, ts in enumerate(timestamps):
+        for idx, requested_ts in enumerate(timestamps):
             frame_png = td_p / f"f_{idx:02d}.png"
-            res = subprocess.run(
-                [
-                    "ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
-                    "-ss", f"{ts:.3f}", "-i", str(video_path),
-                    "-frames:v", "1", "-vf", f"scale={thumb_width}:-2",
-                    str(frame_png),
-                ],
-                capture_output=True, text=True,
-            )
-            if res.returncode != 0 or not frame_png.exists():
-                raise RuntimeError(f"FFmpeg frame extraction failed at t={ts}s: {res.stderr.strip()}")
-            fno = int(round(ts * fps))
+            # Some containers cannot decode the nominal final frame at duration-50ms.
+            # Retry progressively earlier timestamps and validate the image, not only FFmpeg's exit code.
+            margin = max(0.10, 2.0 / max(fps, 1.0))
+            candidates = [requested_ts, duration - margin, duration - max(0.25, 5.0 / max(fps, 1.0)), duration - 0.5, 0.0]
+            candidates = list(dict.fromkeys(round(max(0.0, min(duration - 0.001, t)), 3) for t in candidates))
+            extracted_ts = None
+            last_error = ""
+            for candidate_ts in candidates:
+                frame_png.unlink(missing_ok=True)
+                res = subprocess.run(
+                    [
+                        "ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
+                        "-ss", f"{candidate_ts:.3f}", "-i", str(video_path),
+                        "-frames:v", "1", "-vf", f"scale={thumb_width}:-2",
+                        str(frame_png),
+                    ],
+                    capture_output=True, text=True,
+                )
+                last_error = res.stderr.strip()
+                valid_image = frame_png.is_file() and frame_png.stat().st_size > 0
+                if valid_image and has_pil:
+                    try:
+                        with Image.open(frame_png) as check_image:
+                            check_image.verify()
+                    except Exception:
+                        valid_image = False
+                if res.returncode == 0 and valid_image:
+                    extracted_ts = candidate_ts
+                    break
+            if extracted_ts is None:
+                raise RuntimeError(
+                    f"FFmpeg could not extract a valid frame for sample {idx + 1}; "
+                    f"tried timestamps={candidates}; last_error={last_error}"
+                )
+            fno = int(round(extracted_ts * fps))
             if has_pil:
-                im = Image.open(frame_png).convert("RGB")
-                thumbs.append((ts, fno, im))
-            sampled.append({"index": idx + 1, "timecode_sec": ts, "frame_number": fno})
+                with Image.open(frame_png) as im_file:
+                    im = im_file.convert("RGB")
+                thumbs.append((extracted_ts, fno, im))
+            sampled.append({
+                "index": idx + 1,
+                "requested_timecode_sec": requested_ts,
+                "timecode_sec": extracted_ts,
+                "frame_number": fno,
+                "used_fallback": extracted_ts != requested_ts,
+            })
 
         cols = min(3, num_frames)
         rows = math.ceil(num_frames / cols)
