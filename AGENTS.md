@@ -1,4 +1,4 @@
-# AGENTS.md — FIKRA STUDIO V3.6 (Single Source of Truth)
+# AGENTS.md — FIKRA STUDIO V5.0 PRO (Single Source of Truth)
 
 > **Activation Charter:** [`ACTIVATION_PROMPT.md`](ACTIVATION_PROMPT.md)
 

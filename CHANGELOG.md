@@ -2,6 +2,16 @@
 
 All notable changes to this project are documented here.
 
+## [5.0.0] — 2026-12-27 (Branch: `main`)
+### Added & Upgraded (Assets-First & 60fps Smoothness Constitution)
+- **Constitution & Live Vault References:** Added `references/V50_ASSETS_AND_SMOOTHNESS_CONSTITUTION.md` (Assets First, `One Shape, Never Cut`, `Zero Dead Hold`, `65%–75%` overlap, `EXPO_OUT`/`SILK_IN_OUT`/`SPRING_V5`/`TACTILE_PRESS`, `Camera-Mouse Coupling ±22px`, 10-point Visual QA Gate) and `references/DRIVE_ASSET_INDEX_LINKS.json` (lazy-load links to MediaFire 5,215 files / 17.31 GB & `SFX_MASTER_INDEX_V4.json` 1,403 clean CC0 SFX; preserves `تأثيرات دم`, `أشخاص`, and melodic audio in Drive with mode-only code filtering).
+- **Core V5.0 Production Scripts (`scripts/`):**
+  - `scripts/smoothness_v5.py` & `scripts/smoothness_v5.ts` — Deterministic easing, spring, tactile press, stagger (`+0/+2/+4/+5f` @ 30fps, doubled @ 60fps), overlap (`65–75%`), camera-mouse coupling (`±22px`), and breathing drift (`1.00 → 1.02`).
+  - `scripts/render_arabic_harfbuzz.py` — `2x` transparent Arabic RTL PNG/SVG generator via Playwright Chromium / Pango fallback (workaround for EffectCraft RTL issues `storytold/craft-libs#198`, `#3667`).
+  - `scripts/blender_hero_asset.py` — Headless Blender 4.0.2 Cycles CPU studio hero emblem renderer with transparent `RGBA` output (safe `use_denoising = False` for Linux headless builds without OIDN).
+  - `scripts/qa_contact_sheet.py` — 30-frame contact sheet generator (`qa_contact_sheet_30frames.png`) with TikTok 9:16 safe-zone overlays (`288/672/120/192px`), `ffprobe`, EBU R128 `LUFS`, and `-91 dB` digital silence check.
+- **Updated Governance Docs:** Upgraded `SKILL.md`, `README.md`, `AGENTS.md`, and `SYSTEM_MANIFEST.json` to `V5.0.0 PRO`.
+
 ## [3.6.0] — 2026-11-28 (Branch: `feature/v3.6-quality-evolution`)
 ### Added & Fixed (Maximum Quality Evolution)
 - **Conflict Resolutions:** Unified NO-MUSIC policy in `02_WORKFLOWS/UNIVERSAL_VIDEO_WORKFLOW.md`, added optional `aspect_ratio` (`9:16`, `16:9`, `1:1`) to `quickstart_blueprint()`, widened `.github/workflows/ci.yml` branch triggers (`feature/**`, `fix/**`, `development/**`), and removed duplicate `<ArabicCaptionOverlay />` inside `SampleFikraHook.tsx`.

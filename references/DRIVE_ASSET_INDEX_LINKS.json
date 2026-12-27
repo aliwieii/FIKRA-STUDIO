@@ -1,0 +1,55 @@
+{
+  "schema_version": "5.0.0",
+  "loading_policy": "lazy_load_only_never_download_entire_vault",
+  "workspace_root": {
+    "name": "فكرة استوديو",
+    "drive_folder_id": "1ECUNlkRilycxvMg5e46HET3JnE43ZmGK",
+    "url": "https://drive.google.com/drive/folders/1ECUNlkRilycxvMg5e46HET3JnE43ZmGK"
+  },
+  "mediafire_6300_vault": {
+    "name": "08_حزمة_6300_ملحق_مونتاج_MediaFire",
+    "drive_folder_id": "1hwIr4rvxZvgwKZUf_RRgLm-9ANhHllbo",
+    "url": "https://drive.google.com/drive/folders/1hwIr4rvxZvgwKZUf_RRgLm-9ANhHllbo",
+    "stats": {
+      "folders": 34,
+      "extracted_files": 5215,
+      "total_size_gb": 17.31
+    },
+    "indexes": {
+      "markdown_id": "1t-oLm6ffwqE46tJpolo9ik7RqSPcNeGW",
+      "markdown_name": "00_INDEX_6300_ASSETS.md",
+      "json_id": "16rnpY1l1sH9yeXsNzIzYUvBdpKNZRvVh",
+      "json_name": "00_INDEX_6300_ASSETS.json"
+    },
+    "priority_subfolders": {
+      "overlay_4k_clean_pack": "1qFkon7jwW0dsXiJy04wFj1AyKL0ZnDmL",
+      "overlays": "1laVzJgQb89OWtcCTeEXmbCmrRkC2t1En",
+      "lighting": "1lsPxfWP5jj6dmhVuTc6bPth8hhsSELOH",
+      "textures": "1KsUqcmDzrg4CtEr4kW75_AhgeswVe8RS",
+      "sfx_mega_pack": "1fv_wisYbBBojofd9MBILbIesUDRjmzKo",
+      "chroma_4k_clean_pack": "1a6caDGP4pi33xr23tGY9RZvNupntcSHH",
+      "effects": "19Oq7nQfUQjN7BdjGIsS7Pfw1-fp3yWa1"
+    }
+  },
+  "sfx_master_index_v4": {
+    "name": "SFX_MASTER_INDEX_V4.json",
+    "drive_file_id": "1toPCBGPaacZioIyKYcGopsExvTtziuKb",
+    "clean_cc0_count": 1403,
+    "indexed_total_records": 1462
+  },
+  "retention_and_mode_filtering_policy": {
+    "never_delete_from_drive": [
+      "تأثيرات دم",
+      "أشخاص",
+      "melodic_or_nasheed_audio"
+    ],
+    "rule": "Preserve all raw folders in Google Drive for independent projects; automatically filter/block restricted categories only in code when FIKRA_CHANNEL_MODE (@fikra.ai0) is active."
+  },
+  "blocked_in_fikra_channel_mode": [
+    "تأثيرات دم",
+    "أشخاص",
+    "music",
+    "melodic_audio",
+    "instruments"
+  ]
+}

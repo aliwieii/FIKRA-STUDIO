@@ -1,8 +1,8 @@
 {
   "name": "FIKRA STUDIO",
-  "version": "3.6.0",
-  "identity": "AGENT-FIRST UNIVERSAL CREATIVE PRODUCTION SYSTEM",
-  "branch": "feature/v3.3-creative-experience",
+  "version": "5.0.0",
+  "identity": "AGENT-FIRST UNIVERSAL CREATIVE PRODUCTION SYSTEM (V5.0 PRO — ASSETS FIRST & 60FPS SMOOTHNESS)",
+  "branch": "main",
   "source_of_truth": "AGENTS.md",
   "agent_routers": {
     "gemini": "GEMINI.md",
@@ -58,7 +58,7 @@
     "html_gallery": "03_STYLE_LIBRARY/FIKRA_STYLE_GALLERY_V33.html",
     "naming_map": "FIKRA_STYLE_NAMING_MAP.md"
   },
-  "release_tag": "v3.6.0",
+  "release_tag": "v5.0.0",
   "v3_4_upgrades": {
     "motion_craft_catalog": "03_STYLE_LIBRARY/MOTION_CRAFT_AND_REEL_PRESETS_V34.json",
     "motion_craft_module": "fikra_v3/motion_craft.py",
@@ -91,5 +91,23 @@
     "quality_scorer": "fikra_v3/quality_scorer.py",
     "audio_mastering": "fikra_v3/media_intelligence.py::analyze_audio_mastering",
     "arabic_render_qa": "fikra_v3/arabic_qa.py::render_arabic_caption_fixture"
+  },
+  "v5_0_upgrades": {
+    "constitution": "references/V50_ASSETS_AND_SMOOTHNESS_CONSTITUTION.md",
+    "drive_lazy_index": "references/DRIVE_ASSET_INDEX_LINKS.json",
+    "scripts": {
+      "smoothness_py": "scripts/smoothness_v5.py",
+      "smoothness_ts": "scripts/smoothness_v5.ts",
+      "arabic_harfbuzz_2x": "scripts/render_arabic_harfbuzz.py",
+      "blender_hero_asset": "scripts/blender_hero_asset.py",
+      "qa_contact_sheet_30": "scripts/qa_contact_sheet.py"
+    },
+    "approved_toolchain": [
+      "EffectCraft CLI v0.27.0 + 8 WASM plugins + MCP",
+      "Headless Blender 4.0.2 LTS + sandraschi/blender-mcp",
+      "Playwright Chromium / HarfBuzz / Pango 2x Arabic RTL",
+      "FFmpeg 6.1.1 / FFprobe",
+      "Remotion 4"
+    ]
   }
 }

@@ -1,8 +1,8 @@
 {
   "schema_version": "3.0.0",
-  "generated_at_utc": "2026-11-30T12:02:59Z",
-  "total_assets": 430,
-  "total_bytes": 183344603,
+  "generated_at_utc": "2026-12-27T15:30:22Z",
+  "total_assets": 438,
+  "total_bytes": 183393549,
   "excluded_self_generated": [
     "09_ASSET_AND_RIGHTS_REGISTRY/ASSET_INDEX.csv",
     "09_ASSET_AND_RIGHTS_REGISTRY/ASSET_REGISTRY.csv",
@@ -5457,7 +5457,7 @@
       "name": "TEST_RESULTS.md",
       "extension": ".md",
       "size_bytes": 1210,
-      "sha256": "54050b8582b8509337bf1068828d6d87002ea47b81c303e84b6b7ad41803ba56",
+      "sha256": "06f1f9bbe9327024fbfd39f5c5f3a1853815bc340713743a29bbc885f0bcbbcb",
       "category": "governance_qa",
       "usage_type": "audit_and_registry",
       "rights_status": "Internal/Governance",
@@ -5636,8 +5636,8 @@
       "path": "AGENTS.md",
       "name": "AGENTS.md",
       "extension": ".md",
-      "size_bytes": 4527,
-      "sha256": "b00e730f1d5387167b1246df265c45caa89f269b0f6cdf694a5003c1de1ae9c5",
+      "size_bytes": 4531,
+      "sha256": "35c76d84ae7e4d5548af157f17615df30d4d5496afe1aae210746e6855492f8f",
       "category": "root_documentation",
       "usage_type": "agent_entrypoint",
       "rights_status": "Internal/Open-Source",
@@ -5681,8 +5681,8 @@
       "path": "CHANGELOG.md",
       "name": "CHANGELOG.md",
       "extension": ".md",
-      "size_bytes": 9437,
-      "sha256": "84b2245b796015dd354992eb7c012a4e49d13a3ceb435acbf261863d7c69812b",
+      "size_bytes": 11164,
+      "sha256": "82aa81458c9170d89dc3dae8813594b5cb26fa13596c89ff4424a445765f154c",
       "category": "root_documentation",
       "usage_type": "agent_entrypoint",
       "rights_status": "Internal/Open-Source",
@@ -5876,8 +5876,8 @@
       "path": "README.md",
       "name": "README.md",
       "extension": ".md",
-      "size_bytes": 3264,
-      "sha256": "6eb413b573ae6e6f7e4d7321c0f4cadf677b12dd166f27c445315d7930f9b182",
+      "size_bytes": 3878,
+      "sha256": "3f12760e5803f219eb1fa2178488098c250e3a8536a2c17ef5d738327d108667",
       "category": "root_documentation",
       "usage_type": "agent_entrypoint",
       "rights_status": "Internal/Open-Source",
@@ -5921,8 +5921,8 @@
       "path": "SKILL.md",
       "name": "SKILL.md",
       "extension": ".md",
-      "size_bytes": 18704,
-      "sha256": "32d3f6c0f4e76c540ddc79f0e84a3810b31b12d242a3a66fb3a54c6bda26b9d1",
+      "size_bytes": 20677,
+      "sha256": "219fb3fca5e1a8d01372e38a5d044c18c3ff7b16f0eb10478598db8d0364eb0c",
       "category": "root_documentation",
       "usage_type": "agent_entrypoint",
       "rights_status": "Internal/Open-Source",
@@ -6161,8 +6161,8 @@
       "path": "fikra_v3/__init__.py",
       "name": "__init__.py",
       "extension": ".py",
-      "size_bytes": 817,
-      "sha256": "f583dcc00f5eed3b2cf55865e4036b4397d867fe8b1abd164739a16434184cf6",
+      "size_bytes": 821,
+      "sha256": "6a0441b30dbc58189bfe4ffbf788110a3b9a58932cf89ee64725cdc150a5962a",
       "category": "v3_runtime",
       "usage_type": "executable_engine",
       "rights_status": "Internal/MIT",
@@ -6548,6 +6548,111 @@
     },
     {
       "asset_id": "AST-0417",
+      "path": "references/DRIVE_ASSET_INDEX_LINKS.json",
+      "name": "DRIVE_ASSET_INDEX_LINKS.json",
+      "extension": ".json",
+      "size_bytes": 2031,
+      "sha256": "11646f3f6ad9287121496e4637747047eaf1436a426f8e5de0d23907f945d749",
+      "category": "root_documentation",
+      "usage_type": "agent_entrypoint",
+      "rights_status": "Internal/Open-Source",
+      "style_ids": [],
+      "logo_ids": [],
+      "ref_ids": [],
+      "verified": true
+    },
+    {
+      "asset_id": "AST-0418",
+      "path": "references/V50_ASSETS_AND_SMOOTHNESS_CONSTITUTION.md",
+      "name": "V50_ASSETS_AND_SMOOTHNESS_CONSTITUTION.md",
+      "extension": ".md",
+      "size_bytes": 8346,
+      "sha256": "f7a69826141253ac8c27ac8dd776b8826a4fa2977cf8bdfcc09b268cd0c828f3",
+      "category": "root_documentation",
+      "usage_type": "agent_entrypoint",
+      "rights_status": "Internal/Open-Source",
+      "style_ids": [],
+      "logo_ids": [],
+      "ref_ids": [],
+      "verified": true
+    },
+    {
+      "asset_id": "AST-0419",
+      "path": "scripts/blender_hero_asset.py",
+      "name": "blender_hero_asset.py",
+      "extension": ".py",
+      "size_bytes": 8716,
+      "sha256": "0d530b568c4e234a5b1e0cd6f92df30630fb36e36e5dc920a8806c1a65ec1878",
+      "category": "root_documentation",
+      "usage_type": "agent_entrypoint",
+      "rights_status": "Internal/Open-Source",
+      "style_ids": [],
+      "logo_ids": [],
+      "ref_ids": [],
+      "verified": true
+    },
+    {
+      "asset_id": "AST-0420",
+      "path": "scripts/qa_contact_sheet.py",
+      "name": "qa_contact_sheet.py",
+      "extension": ".py",
+      "size_bytes": 7938,
+      "sha256": "bd27032ef15410faea70b5c7b61ff31fe6c6f522768b426c2d1767213d1d6fb4",
+      "category": "root_documentation",
+      "usage_type": "agent_entrypoint",
+      "rights_status": "Internal/Open-Source",
+      "style_ids": [],
+      "logo_ids": [],
+      "ref_ids": [],
+      "verified": true
+    },
+    {
+      "asset_id": "AST-0421",
+      "path": "scripts/render_arabic_harfbuzz.py",
+      "name": "render_arabic_harfbuzz.py",
+      "extension": ".py",
+      "size_bytes": 6082,
+      "sha256": "185c8c3ae14131dd2aae254e66dcd1dec273f3af57ea2638d89df9096e9edfd9",
+      "category": "root_documentation",
+      "usage_type": "agent_entrypoint",
+      "rights_status": "Internal/Open-Source",
+      "style_ids": [],
+      "logo_ids": [],
+      "ref_ids": [],
+      "verified": true
+    },
+    {
+      "asset_id": "AST-0422",
+      "path": "scripts/smoothness_v5.py",
+      "name": "smoothness_v5.py",
+      "extension": ".py",
+      "size_bytes": 5117,
+      "sha256": "fb23035add8db8a2e7f6702aa709cb812817639dadb1135181c12781226c406e",
+      "category": "root_documentation",
+      "usage_type": "agent_entrypoint",
+      "rights_status": "Internal/Open-Source",
+      "style_ids": [],
+      "logo_ids": [],
+      "ref_ids": [],
+      "verified": true
+    },
+    {
+      "asset_id": "AST-0423",
+      "path": "scripts/smoothness_v5.ts",
+      "name": "smoothness_v5.ts",
+      "extension": ".ts",
+      "size_bytes": 3652,
+      "sha256": "c7239001f1855aec96e6280f29247652d0a2cc2d4de837512ce284d8b89b5a4b",
+      "category": "root_documentation",
+      "usage_type": "agent_entrypoint",
+      "rights_status": "Internal/Open-Source",
+      "style_ids": [],
+      "logo_ids": [],
+      "ref_ids": [],
+      "verified": true
+    },
+    {
+      "asset_id": "AST-0424",
       "path": "tests/__init__.py",
       "name": "__init__.py",
       "extension": ".py",
@@ -6562,7 +6667,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0418",
+      "asset_id": "AST-0425",
       "path": "tests/test_arabic_qa.py",
       "name": "test_arabic_qa.py",
       "extension": ".py",
@@ -6577,7 +6682,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0419",
+      "asset_id": "AST-0426",
       "path": "tests/test_asset_and_graph.py",
       "name": "test_asset_and_graph.py",
       "extension": ".py",
@@ -6592,7 +6697,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0420",
+      "asset_id": "AST-0427",
       "path": "tests/test_context_and_modes.py",
       "name": "test_context_and_modes.py",
       "extension": ".py",
@@ -6607,7 +6712,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0421",
+      "asset_id": "AST-0428",
       "path": "tests/test_engines_and_regression.py",
       "name": "test_engines_and_regression.py",
       "extension": ".py",
@@ -6622,7 +6727,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0422",
+      "asset_id": "AST-0429",
       "path": "tests/test_media_intelligence.py",
       "name": "test_media_intelligence.py",
       "extension": ".py",
@@ -6637,7 +6742,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0423",
+      "asset_id": "AST-0430",
       "path": "tests/test_production_readiness_fixes.py",
       "name": "test_production_readiness_fixes.py",
       "extension": ".py",
@@ -6652,7 +6757,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0424",
+      "asset_id": "AST-0431",
       "path": "tests/test_state_approvals_prompt.py",
       "name": "test_state_approvals_prompt.py",
       "extension": ".py",
@@ -6667,7 +6772,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0425",
+      "asset_id": "AST-0432",
       "path": "tests/test_v31_upgrades.py",
       "name": "test_v31_upgrades.py",
       "extension": ".py",
@@ -6682,7 +6787,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0426",
+      "asset_id": "AST-0433",
       "path": "tests/test_v32_visual_intelligence.py",
       "name": "test_v32_visual_intelligence.py",
       "extension": ".py",
@@ -6697,7 +6802,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0427",
+      "asset_id": "AST-0434",
       "path": "tests/test_v33_creative_experience.py",
       "name": "test_v33_creative_experience.py",
       "extension": ".py",
@@ -6712,7 +6817,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0428",
+      "asset_id": "AST-0435",
       "path": "tests/test_v34_motion_craft.py",
       "name": "test_v34_motion_craft.py",
       "extension": ".py",
@@ -6727,7 +6832,7 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0429",
+      "asset_id": "AST-0436",
       "path": "tests/test_v35_upgrade.py",
       "name": "test_v35_upgrade.py",
       "extension": ".py",
@@ -6742,12 +6847,27 @@
       "verified": true
     },
     {
-      "asset_id": "AST-0430",
+      "asset_id": "AST-0437",
       "path": "tests/test_v36_quality_evolution.py",
       "name": "test_v36_quality_evolution.py",
       "extension": ".py",
       "size_bytes": 7861,
-      "sha256": "612f0b87432d41ed1a9c2a10a48d41aa7d81ad2a823feb70e908b01c7fb81082",
+      "sha256": "f37d9d79841390ec69432fcfc2b87c84db0a7fb40a4d98223a7e23be6b89c79d",
+      "category": "qa_tests",
+      "usage_type": "automated_verification",
+      "rights_status": "Internal/MIT",
+      "style_ids": [],
+      "logo_ids": [],
+      "ref_ids": [],
+      "verified": true
+    },
+    {
+      "asset_id": "AST-0438",
+      "path": "tests/test_v50_smoothness_and_scripts.py",
+      "name": "test_v50_smoothness_and_scripts.py",
+      "extension": ".py",
+      "size_bytes": 2742,
+      "sha256": "0ce6ba940111cac66f17d168e59075c673ca9658958b12122a8b3121cffd2599",
       "category": "qa_tests",
       "usage_type": "automated_verification",
       "rights_status": "Internal/MIT",

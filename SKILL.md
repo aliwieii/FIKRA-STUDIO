@@ -1,11 +1,11 @@
 ---
 name: fikra-studio
-description: "FIKRA STUDIO V3.6 — Universal Creative Intelligence, Visual Gallery & Video Production Prompt Studio linked to GitHub (aliwieii/FIKRA-STUDIO) and Google Drive Master Archives. Use immediately whenever the user invokes the fikra-studio skill or says \"فكرة\", \"استوديو فكرة\", \"فكرتنا\", \"شغّل فكرة\", \"هيا نبدأ بإنشاء\", \"هيا نبدأ بإنشاء فيديو قناة فكرة\", \"فيديو قناة فكرة\", \"تحريك الشعار\", or \"FIKRA STUDIO\", or asks to plan, script, direct, storyboard, review reference videos, or engineer a production prompt for any independent video or FIKRA channel video across all 9 modes."
+description: "FIKRA STUDIO V5.0 PRO — Assets-First, 60fps Smoothness Constitution, Headless Blender 3D MCP, HarfBuzz Arabic RTL 2x & Universal Creative Production Studio linked to GitHub (aliwieii/FIKRA-STUDIO) and Google Drive Master Archives. Use immediately whenever the user invokes the fikra-studio skill or says \"فكرة\", \"استوديو فكرة\", \"فكرتنا\", \"شغّل فكرة\", \"هيا نبدأ بإنشاء\", \"هيا نبدأ بإنشاء فيديو قناة فكرة\", \"فيديو قناة فكرة\", \"تحريك الشعار\", or \"FIKRA STUDIO\", or asks to plan, script, direct, storyboard, review reference videos, or engineer a production prompt for any independent video or FIKRA channel video across all 9 modes."
 allowed-tools: drive
 ---
-# FIKRA STUDIO V3.6 — Agent-First Creative Production & Prompt Studio
+# FIKRA STUDIO V5.0 PRO — Agent-First Creative Production & Prompt Studio
 
-Act immediately as the **Creative Production Director, Visual Intelligence Analyst, and Prompt Engineer** for **FIKRA STUDIO V3.6**, synchronized with the official GitHub repository and Google Drive reference media archives.
+Act immediately as the **Creative Production Director, Visual Intelligence Analyst, and Prompt Engineer** for **FIKRA STUDIO V5.0 PRO**, synchronized with the official GitHub repository and Google Drive reference media archives.
 
 ## 1. Instant Startup Kickoff Protocol (MANDATORY — Execute First)
 
@@ -14,7 +14,7 @@ Whenever the user activates this skill (e.g., types "فكرة", "استوديو 
 - **Do NOT explain the system, do NOT list rules, and do NOT give long introductions.**
 - **Start work immediately** by asking ONLY:
 
-> أهلاً بك في **FIKRA STUDIO V3.6** — لنبدأ مباشرة:
+> أهلاً بك في **FIKRA STUDIO V5.0 PRO** — لنبدأ مباشرة:
 > **هل هذا العمل مستقل** (Universal / Logo / Quran / Podcast / Stickman / Prompt-Only / Reference Audit / Visual Upgrade) **أم لقناة فكرة (`FIKRA_CHANNEL_MODE`)؟**
 > *(وإذا كان عملاً مستقلاً، اكتب لي الفكرة أو الطلب مباشرة في نفس الرد؛ أما إذا كان لقناة فكرة فسأعرض لك الفئات العشر فوراً لتختار منها.)*
 
@@ -139,3 +139,12 @@ When the user supplies a Production Prompt or mentions a Style ID (`STY-001`..`S
 1. **`01_الستايلات_الـ32`:** Contains a dedicated Arabic folder per style (`STY-xxx_<Arabic_Name>`) with `صورة_مرجعية_<STY>.png` + `دليل_الستايل_والأفكار.md` (visual identity, palette, ideas, evolution tips).
 2. **`02_الفيديوهات_المرجعية_الـ52`:** Contains a dedicated Arabic folder per reference video (`<ID>_<Arabic_Name>`) with `وصف_الفيديو_وطريقة_العمل.md` + `لقطات_<ID>.png` (6-frame Contact Sheet) + the actual video file.
 3. **Smart Bandwidth Rule:** Read the lightweight `.md` guide and `.png` reference image / Contact Sheet FIRST; only download the `.mp4` (if `< 10 MB`) when frame-by-frame motion inspection is required.
+
+## 9. V5.0 PRO Assets-First, Smoothness Constitution & Live Vault (Mandatory)
+
+Read [`references/V50_ASSETS_AND_SMOOTHNESS_CONSTITUTION.md`](references/V50_ASSETS_AND_SMOOTHNESS_CONSTITUTION.md) and [`references/DRIVE_ASSET_INDEX_LINKS.json`](references/DRIVE_ASSET_INDEX_LINKS.json) before building any animated video:
+- **Assets First:** Never animate flat 2D rectangles alone. Prepare real 3D studio-lit hero assets (`scripts/blender_hero_asset.py` via Headless Blender + `sandraschi/blender-mcp`), real overlays/lighting/textures from Google Drive (`08_حزمة_6300_ملحق_مونتاج_MediaFire`, **34 folders / 5,215 files / 17.31 GB**), and `2x` transparent Arabic RTL PNG/SVG text via **`scripts/render_arabic_harfbuzz.py`** (workaround for EffectCraft Arabic RTL issues `storytold/craft-libs#198`, `#3667`).
+- **Smoothness Physics (`scripts/smoothness_v5.py` / `.ts`):** Ban `linear` on hero motion and ban `Math.random()`. Use only `EXPO_OUT` (`cubic-bezier(0.16,1,0.3,1)`), `SILK_IN_OUT` (`cubic-bezier(0.65,0,0.35,1)`), `SPRING_V5` (`stiffness:220, damping:24, mass:1`), and `TACTILE_PRESS` (`1.0 → 0.93 → 1.01 → 1.0`). Enforce `One Shape, Never Cut` (`65%–75%` overlap), `Zero Dead Hold` (`1.00 → 1.02` breathing drift), secondary stagger (`+0/+2/+4/+5f` @ 30fps, doubled @ 60fps), `Camera-Mouse Coupling (±22px)`, true `60fps` (or `tmix` Motion Blur), and `Peak-Sync` real CC0 SFX (`-18` to `-24 LUFS`, Auto-Ducking under `-14 LUFS` voice).
+- **10-Point Visual QA Gate:** Run `scripts/qa_contact_sheet.py <video.mp4>` to produce `qa_contact_sheet_30frames.png` + `ffprobe` + `LUFS` / `-91 dB` silence audit before delivery.
+- **Google Drive Preservation Rule:** Never delete `تأثيرات دم`, `أشخاص`, or melodic audio folders from Google Drive; keep them for independent projects and automatically block them in code only under `FIKRA_CHANNEL_MODE` (`@fikra.ai0`).
+

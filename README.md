@@ -1,13 +1,13 @@
-# FIKRA STUDIO V3.6 — Agent-First Universal Creative Production System
+# FIKRA STUDIO V5.0 PRO — Assets-First Universal Creative Production System
 
-> **AI Agents Start Here:** Read [`ACTIVATION_PROMPT.md`](ACTIVATION_PROMPT.md) first as your complete operating charter, then [`AGENTS.md`](AGENTS.md) and [`SYSTEM_MANIFEST.json`](SYSTEM_MANIFEST.json).
+> **AI Agents Start Here:** Read [`ACTIVATION_PROMPT.md`](ACTIVATION_PROMPT.md), [`AGENTS.md`](AGENTS.md), [`references/V50_ASSETS_AND_SMOOTHNESS_CONSTITUTION.md`](references/V50_ASSETS_AND_SMOOTHNESS_CONSTITUTION.md), and [`SYSTEM_MANIFEST.json`](SYSTEM_MANIFEST.json).
 
 
-[![Version](https://img.shields.io/badge/version-3.0.0--rc.1-blue.svg)](CHANGELOG.md)
-[![Branch](https://img.shields.io/badge/branch-development%2Fv3.0-orange.svg)](V3_DEVELOPMENT_PLAN.md)
-[![Architecture](https://img.shields.io/badge/architecture-Agent--First-emerald.svg)](AGENTS.md)
+[![Version](https://img.shields.io/badge/version-5.0.0--PRO-gold.svg)](CHANGELOG.md)
+[![Branch](https://img.shields.io/badge/branch-main-emerald.svg)](V3_DEVELOPMENT_PLAN.md)
+[![Architecture](https://img.shields.io/badge/architecture-Assets--First%20%7C%2060fps-blue.svg)](references/V50_ASSETS_AND_SMOOTHNESS_CONSTITUTION.md)
 
-**FIKRA STUDIO V3.6** transforms FIKRA STUDIO V2.0 into an executable, verifiable, **Agent-First Creative Production System** that Gemini, Claude, ChatGPT, Antigravity, Cursor, and Codex can understand, query, validate, and operate without relying on prior chat history.
+**FIKRA STUDIO V5.0 PRO** combines the executable **Agent-First Creative Production System** (`fikra_v3`) with an **Assets-First & 60fps Smoothness Pipeline**: Headless Blender 3D studio hero assets, HarfBuzz/Chromium `2x` Arabic RTL overlays, EffectCraft CLI v0.27.0 + 8 WASM plugins, lazy-loaded Google Drive MediaFire vault (5,215 files / 1,403 clean CC0 SFX), and a mandatory 30-frame Visual QA Gate.
 
 ## Start Here (For AI Agents & Engineers)
 - **Single Source of Truth:** [`AGENTS.md`](AGENTS.md)
@@ -43,6 +43,7 @@ node 08_PROJECT_ASSETS/CODE_AND_SCRIPTS/MOTALIM_REMOTION_VIDEO_TEMPLATE/scripts/
 | **V1.0** | Immutable Baseline (`archive/baseline_manifests/v1_core_sha256_manifest.json`) | 271 files: Central Mode Router, 32 visual styles, 17 logo animations, 52 reference video cards. |
 | **V2.0** | Tagged `v2.0.0-baseline` on `main` (284 files) | RTL Command Hub, Remotion 4 starter, HyperFrames HTML starter, visual storyboard. |
 | **V3.0 RC** | Active on `development/v3.0` | Agent-First entrypoints, 15 executable `fikra_v3` modules (A–O), unified JSON/CSV/SQLite Asset Registry + Knowledge Graph, fixed Remotion Arabic pagination & real FFmpeg audio analysis, 0 broken links, automated CI & regression tests. |
+| **V5.0 PRO** | Current (`main`) | Assets-First & Smoothness Constitution (`references/V50_ASSETS_AND_SMOOTHNESS_CONSTITUTION.md`), `scripts/smoothness_v5.{py,ts}`, `scripts/render_arabic_harfbuzz.py`, `scripts/blender_hero_asset.py`, `scripts/qa_contact_sheet.py`, and lazy-load Google Drive MediaFire/SFX vault links (`references/DRIVE_ASSET_INDEX_LINKS.json`). |
 
 ## Core Governance & Reports
 - [`V3_DEVELOPMENT_PLAN.md`](V3_DEVELOPMENT_PLAN.md) · [`SKILLS_AUDIT.md`](SKILLS_AUDIT.md) · [`ISSUES_REGISTER.md`](ISSUES_REGISTER.md)
