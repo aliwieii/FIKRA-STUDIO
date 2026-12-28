@@ -1,11 +1,11 @@
-# FIKRA STUDIO V5.0 PRO — Assets-First Universal Creative Production System
+# FIKRA STUDIO V5.1 PRO ULTIMATE — Assets-First Universal Creative Production System
 
-> **AI Agents Start Here:** Read [`ACTIVATION_PROMPT.md`](ACTIVATION_PROMPT.md), [`AGENTS.md`](AGENTS.md), [`references/V50_ASSETS_AND_SMOOTHNESS_CONSTITUTION.md`](references/V50_ASSETS_AND_SMOOTHNESS_CONSTITUTION.md), and [`SYSTEM_MANIFEST.json`](SYSTEM_MANIFEST.json).
+> **AI Agents Start Here:** Read [`ACTIVATION_PROMPT.md`](ACTIVATION_PROMPT.md), [`AGENTS.md`](AGENTS.md), [`MUSE_V51_DIRECTOR_MANUAL.md`](MUSE_V51_DIRECTOR_MANUAL.md), [`references/V50_ASSETS_AND_SMOOTHNESS_CONSTITUTION.md`](references/V50_ASSETS_AND_SMOOTHNESS_CONSTITUTION.md), and [`SYSTEM_MANIFEST.json`](SYSTEM_MANIFEST.json).
 
 
-[![Version](https://img.shields.io/badge/version-5.0.0--PRO-gold.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-5.1.0--ULTIMATE-gold.svg)](CHANGELOG.md)
 [![Branch](https://img.shields.io/badge/branch-main-emerald.svg)](V3_DEVELOPMENT_PLAN.md)
-[![Architecture](https://img.shields.io/badge/architecture-Assets--First%20%7C%2060fps-blue.svg)](references/V50_ASSETS_AND_SMOOTHNESS_CONSTITUTION.md)
+[![Architecture](https://img.shields.io/badge/architecture-GSAP%2016--Bezier%20%7C%2060fps-blue.svg)](MUSE_V51_DIRECTOR_MANUAL.md)
 
 **FIKRA STUDIO V5.0 PRO** combines the executable **Agent-First Creative Production System** (`fikra_v3`) with an **Assets-First & 60fps Smoothness Pipeline**: Headless Blender 3D studio hero assets, HarfBuzz/Chromium `2x` Arabic RTL overlays, EffectCraft CLI v0.27.0 + 8 WASM plugins, lazy-loaded Google Drive MediaFire vault (5,215 files / 1,403 clean CC0 SFX), and a mandatory 30-frame Visual QA Gate.
 

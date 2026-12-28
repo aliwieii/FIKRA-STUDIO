@@ -23,7 +23,7 @@ class TestV50SmoothnessAndAssets(unittest.TestCase):
 
     def test_manifest_is_v5(self):
         manifest = json.loads((ROOT / "SYSTEM_MANIFEST.json").read_text(encoding="utf-8"))
-        self.assertEqual(manifest["version"], "5.0.0")
+        self.assertTrue(manifest["version"].startswith("5."))
         self.assertIn("v5_0_upgrades", manifest)
 
     def test_easing_and_tactile_press_curves(self):

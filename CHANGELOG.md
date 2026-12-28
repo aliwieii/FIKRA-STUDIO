@@ -2,6 +2,14 @@
 
 All notable changes to this project are documented here.
 
+## [5.1.0] — 2026-12-28 (Branch: `main`)
+### Added & Upgraded (Deep Vault Index, GSAP 16-Segment Bézier, Audio/Pace/Visual QA Gates & Muse Manual)
+- **Smart Descriptive Vault Deep Index (`catalog/FIKRA_VAULT_DEEP_INDEX.json` + `catalog/FIKRA_VAULT_GUIDE.md`):** Indexed **6,702 assets** (5,215 MediaFire 6300 + 1,462 `SFX_MASTER_INDEX_V4` + 25 local offline CC0 SFX) with explicit `visual_description_ar`, `how_to_use`, `best_use_cases`, `forbidden_uses`, and `channel_safety.fikra_ai0_safe` (6,604 safe / 98 independent-only; zero deletions from Drive).
+- **Audio, Sync & Pacing Gates (`scripts/`):** `fikra_align_voice.py` (`faster-whisper` with FFmpeg PCM decode), `fikra_check_pace.py` (OpenCV motion >= 4.0%, first-word <= 0.15s), `fikra_check_mix.py` (`-14 LUFS ± 1` / `-18 to -24 LUFS` SFX-only, True Peak <= `-1.5 dBTP`).
+- **Strict Visual & Motion QA Inspector (`scripts/fikra_visual_qa_inspector.py`):** OpenCV Farneback Optical Flow, Frame 0 density, dead holds, stutter/jitter, center occlusion/washout check, `qa_timeline_grid.png` (0.5s steps), `qa_detail_crops.png`, and `qa_visual_report.json` with `--strict` `EXIT CODE 1` rejection.
+- **GSAP 16-Segment Bézier Morph Engine (`templates/gsap_bezier_morph/` + `scripts/fikra_render_gsap.py`):** Topology-matched 16-segment Cubic Bézier SVG morphs (`One Shape, Never Cut`), `clipPath` RTL mask reveals, deterministic `?export=1` Playwright+FFmpeg renderer (`--draft` & `--final` 60fps).
+- **Muse Director System:** Added `MUSE_V51_DIRECTOR_MANUAL.md`, `specs/FIKRA_SCENE_BLUEPRINT_SCHEMA.json`, and `scripts/fikra_director_prompt_builder.py` (generates 500–600+ line frame-by-frame production prompts).
+
 ## [5.0.0] — 2026-12-27 (Branch: `main`)
 ### Added & Upgraded (Assets-First & 60fps Smoothness Constitution)
 - **Constitution & Live Vault References:** Added `references/V50_ASSETS_AND_SMOOTHNESS_CONSTITUTION.md` (Assets First, `One Shape, Never Cut`, `Zero Dead Hold`, `65%–75%` overlap, `EXPO_OUT`/`SILK_IN_OUT`/`SPRING_V5`/`TACTILE_PRESS`, `Camera-Mouse Coupling ±22px`, 10-point Visual QA Gate) and `references/DRIVE_ASSET_INDEX_LINKS.json` (lazy-load links to MediaFire 5,215 files / 17.31 GB & `SFX_MASTER_INDEX_V4.json` 1,403 clean CC0 SFX; preserves `تأثيرات دم`, `أشخاص`, and melodic audio in Drive with mode-only code filtering).

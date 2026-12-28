@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<title>FIKRA STUDIO V5.1 PRO ULTIMATE — 47 ثانية من التركيز</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 1080px;
+    height: 1920px;
+    overflow: hidden;
+    background: #050914;
+    font-family: "Cairo", "IBM Plex Sans Arabic", "Tajawal", sans-serif;
+    direction: rtl;
+  }
+  #stage {
+    position: relative;
+    width: 1080px;
+    height: 1920px;
+    overflow: hidden;
+    background: radial-gradient(circle at 50% 34%, #102650 0%, #071022 52%, #03060E 100%);
+  }
+  #ambientSvg, #morphSvg {
+    position: absolute;
+    inset: 0;
+    width: 1080px;
+    height: 1920px;
+  }
+  /* TikTok safe zone content container: left>=120, right>=192, top>=288, bottom>=672 */
+  .safe-layer {
+    position: absolute;
+    left: 120px;
+    width: 768px;
+    top: 288px;
+    height: 960px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    text-align: center;
+    pointer-events: none;
+  }
+  .badge-top {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 28px;
+    border-radius: 999px;
+    background: rgba(14, 28, 58, 0.88);
+    border: 2px solid rgba(245, 208, 118, 0.72);
+    color: #F5D076;
+    font-size: 28px;
+    font-weight: 700;
+    margin-top: 28px;
+    unicode-bidi: isolate;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
+  }
+  .badge-dot {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #F5D076;
+    box-shadow: 0 0 14px #F5D076;
+  }
+  .headline-wrap {
+    margin-top: 32px;
+    width: 100%;
+    overflow: hidden;
+    flex-shrink: 0;
+  }
+  .headline {
+    font-size: 80px;
+    font-weight: 900;
+    line-height: 1.22;
+    color: #FFFFFF;
+    text-shadow: 0 6px 26px rgba(0, 0, 0, 0.6);
+    white-space: nowrap;
+  }
+  .headline .gold { color: #F5D076; }
+  .subhead {
+    margin-top: 10px;
+    font-family: "IBM Plex Sans Arabic", "Tajawal", sans-serif;
+    font-size: 36px;
+    font-weight: 600;
+    color: #CBD5E1;
+    line-height: 1.35;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  .counter-card {
+    margin-top: 66px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 560px;
+    height: 235px;
+    position: relative;
+    flex-shrink: 0;
+  }
+  .counter-num {
+    font-size: 158px;
+    font-weight: 900;
+    color: #F5D076;
+    line-height: 1.0;
+    font-variant-numeric: tabular-nums;
+    text-shadow: 0 0 42px rgba(245, 208, 118, 0.55);
+  }
+  .counter-label {
+    margin-top: 10px;
+    font-size: 32px;
+    font-weight: 700;
+    color: #E2E8F0;
+    unicode-bidi: isolate;
+  }
+  .pills-row {
+    margin-top: 26px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    width: 600px;
+    flex-shrink: 0;
+  }
+  .pill {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 16px;
+    padding: 15px 24px;
+    border-radius: 24px;
+    background: rgba(15, 27, 56, 0.90);
+    border: 2px solid rgba(147, 197, 253, 0.55);
+    color: #F8FAFC;
+    font-size: 29px;
+    font-weight: 700;
+    direction: rtl;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.42);
+  }
+  .pill-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    background: rgba(245, 208, 118, 0.18);
+    border: 2px solid #F5D076;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #F5D076;
+    font-size: 22px;
+    flex-shrink: 0;
+  }
+  .seal {
+    position: absolute;
+    left: 120px;
+    width: 768px;
+    top: 600px;
+    text-align: center;
+    pointer-events: none;
+  }
+  .seal-ar {
+    font-family: "Amiri", "Cairo", serif;
+    font-size: 164px;
+    font-weight: 700;
+    color: #F5D076;
+    line-height: 1.05;
+    text-shadow: 0 0 46px rgba(245, 208, 118, 0.65);
+  }
+  .seal-en {
+    margin-top: 8px;
+    font-family: "IBM Plex Sans Arabic", sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #93C5FD;
+    direction: ltr;
+  }
+</style>
+</head>
+<body>
+<div id="stage">
+  <svg id="ambientSvg" viewBox="0 0 1080 1920">
+    <defs>
+      <radialGradient id="haloGrad" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#F5D076" stop-opacity="0.34" />
+        <stop offset="55%" stop-color="#3B82F6" stop-opacity="0.16" />
+        <stop offset="100%" stop-color="#050914" stop-opacity="0" />
+      </radialGradient>
+      <linearGradient id="morphFill" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#173164" stop-opacity="0.92" />
+        <stop offset="100%" stop-color="#0A142B" stop-opacity="0.95" />
+      </linearGradient>
+      <linearGradient id="morphStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#F5D076" />
+        <stop offset="50%" stop-color="#60A5FA" />
+        <stop offset="100%" stop-color="#F5D076" />
+      </linearGradient>
+    </defs>
+    <circle id="haloCircle" cx="504" cy="768" r="460" fill="url(#haloGrad)" />
+    <g id="gridLines" opacity="0.14" stroke="#93C5FD" stroke-width="1.5"></g>
+    <g id="particles"></g>
+  </svg>
+
+  <svg id="morphSvg" viewBox="0 0 1080 1920">
+    <circle id="outerOrbit" cx="504" cy="768" r="390" fill="none" stroke="rgba(245,208,118,0.28)" stroke-width="2" stroke-dasharray="18 14" />
+    <circle id="innerOrbit" cx="504" cy="768" r="315" fill="none" stroke="rgba(96,165,250,0.32)" stroke-width="2" stroke-dasharray="10 10" />
+    <path id="heroMorph" d="" fill="url(#morphFill)" stroke="url(#morphStroke)" stroke-width="5" />
+    <path id="heroMorphInner" d="" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="2" />
+  </svg>
+
+  <div class="safe-layer" id="mainLayer">
+    <div class="badge-top" id="topBadge">
+      <span class="badge-dot"></span>
+      <span>FIKRA V5.1 PRO • 60 FPS</span>
+    </div>
+    <div class="headline-wrap">
+      <div class="headline" id="headlineText">47 ثانية <span class="gold">من التركيز</span></div>
+    </div>
+    <div class="subhead" id="subheadText">تحوّل هندسي واحد بدون قصّ أو تقطّع</div>
+
+    <div class="counter-card" id="counterCard">
+      <div class="counter-num" id="counterNum">47</div>
+      <div class="counter-label" id="counterLabel">ثانية تركيز عميق</div>
+    </div>
+
+    <div class="pills-row" id="pillsRow">
+      <div class="pill" id="pill0"><span class="pill-icon">◆</span><span dir="ltr" style="unicode-bidi:isolate;">16-Segment Bézier Morph</span></div>
+      <div class="pill" id="pill1"><span class="pill-icon">●</span><span>أصوات CC0 حقيقية 100%</span></div>
+      <div class="pill" id="pill2"><span class="pill-icon">▲</span><span>صفر موسيقى • صفر جمود ميت</span></div>
+    </div>
+  </div>
+
+  <div class="seal" id="finalSeal">
+    <div class="seal-ar" id="sealAr">فكرة</div>
+    <div class="seal-en" id="sealEn">FIKRA STUDIO V5.1 PRO ULTIMATE</div>
+  </div>
+</div>
+
+<script src="bezier_paths.js"></script>
+<script>
+(function () {
+  const B = window.FikraBezier;
+  const CX = 504; // TikTok safe center X (120 .. 888)
+  const CY = 768; // TikTok safe center Y (288 .. 1248)
+  const DURATION = 10.0;
+
+  // Deterministic PRNG (zero Math.random())
+  function hash01(seed, idx) {
+    let h = 2166136261 ^ seed;
+    const s = seed + ":" + idx;
+    for (let i = 0; i < s.length; i++) {
+      h ^= s.charCodeAt(i);
+      h = Math.imul(h, 16777619);
+    }
+    return ((h >>> 0) % 1000000) / 1000000;
+  }
+
+  // Cubic-bezier evaluator for silky expo.out & silk_in_out
+  function bezier(t, p1x, p1y, p2x, p2y) {
+    const x = Math.max(0, Math.min(1, t));
+    if (x === 0 || x === 1) return x;
+    let u = x;
+    for (let i = 0; i < 8; i++) {
+      const cx = 3 * p1x, bx = 3 * (p2x - p1x) - cx, ax = 1 - cx - bx;
+      const cur = ((ax * u + bx) * u + cx) * u;
+      const dx = (3 * ax * u + 2 * bx) * u + cx;
+      if (Math.abs(dx) < 1e-6) break;
+      u = Math.max(0, Math.min(1, u - (cur - x) / dx));
+    }
+    const cy = 3 * p1y, by = 3 * (p2y - p1y) - cy, ay = 1 - cy - by;
+    return ((ay * u + by) * u + cy) * u;
+  }
+  const expoOut = (t) => bezier(t, 0.16, 1.0, 0.3, 1.0);
+  const silk = (t) => bezier(t, 0.65, 0.0, 0.35, 1.0);
+  const clamp01 = (t) => Math.max(0, Math.min(1, t));
+  function tactile(t) {
+    const x = clamp01(t);
+    if (x < 0.28) return 1.0 - 0.07 * expoOut(x / 0.28);
+    if (x < 0.68) return 0.93 + 0.08 * silk((x - 0.28) / 0.40);
+    return 1.01 - 0.01 * silk((x - 0.68) / 0.32);
+  }
+
+  // Build subtle architectural grid
+  const grid = document.getElementById("gridLines");
+  const svgNS = "http://www.w3.org/2000/svg";
+  for (let gx = 90; gx < 1080; gx += 135) {
+    const l = document.createElementNS(svgNS, "line");
+    l.setAttribute("x1", gx); l.setAttribute("y1", 0);
+    l.setAttribute("x2", gx); l.setAttribute("y2", 1920);
+    grid.appendChild(l);
+  }
+  for (let gy = 120; gy < 1920; gy += 160) {
+    const l = document.createElementNS(svgNS, "line");
+    l.setAttribute("x1", 0); l.setAttribute("y1", gy);
+    l.setAttribute("x2", 1080); l.setAttribute("y2", gy);
+    grid.appendChild(l);
+  }
+
+  // Deterministic floating particles
+  const pGroup = document.getElementById("particles");
+  const pData = [];
+  for (let i = 0; i < 34; i++) {
+    const c = document.createElementNS(svgNS, "circle");
+    const r = 2.5 + hash01(17, i) * 5.5;
+    const gold = hash01(31, i) > 0.35;
+    c.setAttribute("r", r.toFixed(1));
+    c.setAttribute("fill", gold ? "#F5D076" : "#60A5FA");
+    pGroup.appendChild(c);
+    pData.push({
+      el: c,
+      x0: hash01(3, i) * 1080,
+      y0: hash01(7, i) * 1920,
+      spd: 28 + hash01(11, i) * 52,
+      ph: hash01(23, i) * Math.PI * 2,
+    });
+  }
+
+  // Precompute 16-segment Bézier shape keyframes (One Shape, Never Cut)
+  const S_CIRCLE   = B.makeCirclePath(CX, CY, 255);
+  const S_CAPSULE  = B.makeCapsulePath(CX, CY + 25, 650, 310);
+  const S_PHONE    = B.makePhonePath(CX, CY + 10, 680, 740);
+  const S_ROUND    = B.makeRoundedRectPath(CX, CY - 15, 690, 560);
+  const S_STAR     = B.makeStarburstPath(CX, CY - 25, 310, 215);
+  const S_SEAL     = B.makeCirclePath(CX, CY - 30, 285);
+
+  const heroMorph = document.getElementById("heroMorph");
+  const heroMorphInner = document.getElementById("heroMorphInner");
+  const outerOrbit = document.getElementById("outerOrbit");
+  const innerOrbit = document.getElementById("innerOrbit");
+  const haloCircle = document.getElementById("haloCircle");
+  const gridLines = document.getElementById("gridLines");
+
+  const headline = document.getElementById("headlineText");
+  const subhead = document.getElementById("subheadText");
+  const topBadge = document.getElementById("topBadge");
+  const counterCard = document.getElementById("counterCard");
+  const counterNum = document.getElementById("counterNum");
+  const counterLabel = document.getElementById("counterLabel");
+  const pills = [
+    document.getElementById("pill0"),
+    document.getElementById("pill1"),
+    document.getElementById("pill2"),
+  ];
+  const finalSeal = document.getElementById("finalSeal");
+  const sealAr = document.getElementById("sealAr");
+  const sealEn = document.getElementById("sealEn");
+
+  function renderAt(tRaw) {
+    const t = Math.max(0, Math.min(DURATION, tRaw));
+    // Continuous camera-mouse coupling (±22px) + Zero Dead Hold breathing (1.00 -> 1.025)
+    const camX = Math.sin(t * 1.45 + 0.4) * 22;
+    const camY = Math.cos(t * 1.05 + 1.1) * 14;
+    const breath = 1.0 + 0.025 * (0.5 - 0.5 * Math.cos(t * 1.8));
+
+    // Ambient grid & halo parallax (strong visual presence from Frame 0.0s!)
+    gridLines.setAttribute("transform", `translate(${(-camX * 0.6).toFixed(1)}, ${(-camY * 0.6).toFixed(1)})`);
+    haloCircle.setAttribute("cx", (CX + camX * 0.4).toFixed(1));
+    haloCircle.setAttribute("cy", (CY + camY * 0.4).toFixed(1));
+    haloCircle.setAttribute("r", (440 + 40 * Math.sin(t * 1.4)).toFixed(1));
+
+    outerOrbit.setAttribute("transform", `translate(${(camX * 0.5).toFixed(1)}, ${(camY * 0.5).toFixed(1)}) rotate(${(t * 24).toFixed(2)} ${CX} ${CY})`);
+    innerOrbit.setAttribute("transform", `translate(${(camX * 0.7).toFixed(1)}, ${(camY * 0.7).toFixed(1)}) rotate(${(-t * 36).toFixed(2)} ${CX} ${CY})`);
+
+    for (let i = 0; i < pData.length; i++) {
+      const p = pData[i];
+      const px = (p.x0 + camX * 0.55 + Math.sin(t * 1.2 + p.ph) * 28 + 1080) % 1080;
+      const py = (p.y0 - t * p.spd + 1920 * 4) % 1920;
+      const op = 0.25 + 0.55 * (0.5 + 0.5 * Math.sin(t * 2.4 + p.ph));
+      p.el.setAttribute("cx", px.toFixed(1));
+      p.el.setAttribute("cy", py.toFixed(1));
+      p.el.setAttribute("opacity", op.toFixed(2));
+    }
+
+    // Continuous 16-segment Bézier morph sequence (NO cuts!)
+    let shp;
+    if (t < 2.2) {
+      shp = B.morphShapes(S_CIRCLE, S_CAPSULE, silk(t / 2.2));
+    } else if (t < 4.5) {
+      shp = B.morphShapes(S_CAPSULE, S_PHONE, silk((t - 2.2) / 2.3));
+    } else if (t < 6.8) {
+      shp = B.morphShapes(S_PHONE, S_ROUND, silk((t - 4.5) / 2.3));
+    } else if (t < 8.4) {
+      shp = B.morphShapes(S_ROUND, S_STAR, silk((t - 6.8) / 1.6));
+    } else {
+      shp = B.morphShapes(S_STAR, S_SEAL, silk((t - 8.4) / 1.4));
+    }
+
+    // Tactile press at t=5.4 -> 6.1s
+    let tp = 1.0;
+    if (t >= 5.4 && t <= 6.1) {
+      tp = tactile((t - 5.4) / 0.7);
+    }
+    const morphScale = breath * tp;
+    const dStr = B.toPathD(shp);
+    heroMorph.setAttribute("d", dStr);
+    heroMorph.setAttribute("transform", `translate(${(CX + camX).toFixed(1)}, ${(CY + camY).toFixed(1)}) scale(${morphScale.toFixed(4)}) translate(${-CX}, ${-CY})`);
+    heroMorphInner.setAttribute("d", dStr);
+    heroMorphInner.setAttribute("transform", `translate(${(CX + camX * 1.15).toFixed(1)}, ${(CY + camY * 1.15).toFixed(1)}) scale(${(morphScale * 0.91).toFixed(4)}) translate(${-CX}, ${-CY})`);
+
+    // Frame 0.0s ALREADY VISUALLY POPULATED (clipPath reveal starts at 85% open!)
+    const hRev = clamp01(0.18 + expoOut(t / 0.55) * 0.82);
+    headline.style.clipPath = `inset(0 ${((1 - hRev) * 45).toFixed(1)}% 0 0)`;
+    headline.style.transform = `translate(${(camX * 0.35).toFixed(1)}px, ${(camY * 0.35).toFixed(1)}px)`;
+    subhead.style.clipPath = `inset(0 0 0 ${((1 - clamp01(0.2 + expoOut((t - 0.1) / 0.55) * 0.8)) * 30).toFixed(1)}%)`;
+    topBadge.style.transform = `translate(${(camX * 0.25).toFixed(1)}px, ${(camY * 0.25).toFixed(1)}px)`;
+
+    // Phase 1 & 2: Counter 47 -> 0 -> 47 kinetic focus readout (clipPath transition out at 7.0s)
+    const showCounter = t < 7.2;
+    if (showCounter) {
+      const cExit = t < 6.4 ? 0 : silk((t - 6.4) / 0.8);
+      const val = t < 2.2
+        ? 47
+        : Math.max(0, Math.round(47 * (1 - silk((t - 2.2) / 3.8))));
+      counterNum.textContent = String(val).padStart(2, "0");
+      counterLabel.textContent = t < 2.2 ? "ثانية تركيز عميق" : (val === 0 ? "تم التركيز بنجاح!" : "عدّاد التركيز الحتمي");
+      counterCard.style.clipPath = `inset(${(cExit * 50).toFixed(1)}% 0 ${(cExit * 50).toFixed(1)}% 0)`;
+      counterCard.style.transform = `translate(${(camX * 0.7).toFixed(1)}px, ${(camY * 0.7 - cExit * 55).toFixed(1)}px) scale(${(breath * tp).toFixed(4)})`;
+    } else {
+      counterCard.style.clipPath = "inset(50% 0 50% 0)";
+    }
+
+    // Phase 2: Staggered pills via clipPath mask reveal (zero dull opacity fade)
+    const mainFadeOut = t < 7.1 ? 0 : silk((t - 7.1) / 0.75);
+    headline.style.opacity = (1 - mainFadeOut).toFixed(3);
+    subhead.style.opacity = (1 - mainFadeOut).toFixed(3);
+    topBadge.style.opacity = (1 - mainFadeOut * 0.5).toFixed(3);
+
+    for (let i = 0; i < pills.length; i++) {
+      const enter = expoOut((t - (2.4 + i * 0.14)) / 0.55);
+      const exit = t < 6.6 ? 0 : silk((t - (6.6 + i * 0.08)) / 0.55);
+      const reveal = Math.max(0, enter * (1 - exit));
+      pills[i].style.clipPath = `inset(0 ${((1 - reveal) * 100).toFixed(1)}% 0 0)`;
+      pills[i].style.transform = `translate(${((1 - enter) * 40 + camX * (0.3 + i * 0.15)).toFixed(1)}px, ${(camY * 0.45 - exit * 28).toFixed(1)}px) scale(${(i === 1 ? tp : 1.0).toFixed(4)})`;
+    }
+
+    // Phase 3: Luminous «فكرة» closing seal (clipPath circle reveal)
+    const sEnter = t < 7.3 ? 0 : expoOut((t - 7.3) / 0.85);
+    const sPulse = (t >= 8.3 && t <= 9.0) ? 1 + 0.09 * Math.sin(((t - 8.3) / 0.7) * Math.PI) : 1.0;
+    finalSeal.style.clipPath = `circle(${(sEnter * 520).toFixed(1)}px at 50% 50%)`;
+    finalSeal.style.transform = `translate(${(camX * 0.65).toFixed(1)}px, ${(camY * 0.65).toFixed(1)}px) scale(${(breath * sPulse).toFixed(4)})`;
+  }
+
+  // Deterministic timeline API compatible with scripts/fikra_render_gsap.py
+  window.DURATION = DURATION;
+  window.FPS = 60;
+  window.masterTL = {
+    pause(tSec) { renderAt(Number(tSec) || 0); },
+    seek(tSec) { renderAt(Number(tSec) || 0); },
+    duration() { return DURATION; },
+  };
+
+  // Initial Frame 0.0s render immediately (zero blank frame!)
+  renderAt(0);
+})();
+</script>
+</body>
+</html>

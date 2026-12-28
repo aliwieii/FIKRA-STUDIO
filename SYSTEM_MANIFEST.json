@@ -1,7 +1,7 @@
 {
   "name": "FIKRA STUDIO",
-  "version": "5.0.0",
-  "identity": "AGENT-FIRST UNIVERSAL CREATIVE PRODUCTION SYSTEM (V5.0 PRO — ASSETS FIRST & 60FPS SMOOTHNESS)",
+  "version": "5.1.0",
+  "identity": "AGENT-FIRST UNIVERSAL CREATIVE PRODUCTION SYSTEM (V5.1 PRO ULTIMATE — DEEP VAULT, GSAP BEZIER & STRICT QA)",
   "branch": "main",
   "source_of_truth": "AGENTS.md",
   "agent_routers": {
@@ -58,7 +58,7 @@
     "html_gallery": "03_STYLE_LIBRARY/FIKRA_STYLE_GALLERY_V33.html",
     "naming_map": "FIKRA_STYLE_NAMING_MAP.md"
   },
-  "release_tag": "v5.0.0",
+  "release_tag": "v5.1.0",
   "v3_4_upgrades": {
     "motion_craft_catalog": "03_STYLE_LIBRARY/MOTION_CRAFT_AND_REEL_PRESETS_V34.json",
     "motion_craft_module": "fikra_v3/motion_craft.py",
@@ -109,5 +109,21 @@
       "FFmpeg 6.1.1 / FFprobe",
       "Remotion 4"
     ]
+  },
+  "v5_1_upgrades": {
+    "director_manual": "MUSE_V51_DIRECTOR_MANUAL.md",
+    "blueprint_schema": "specs/FIKRA_SCENE_BLUEPRINT_SCHEMA.json",
+    "vault_deep_index": "catalog/FIKRA_VAULT_DEEP_INDEX.json",
+    "vault_guide": "catalog/FIKRA_VAULT_GUIDE.md",
+    "gsap_template": "templates/gsap_bezier_morph/index.html",
+    "scripts": {
+      "align_voice": "scripts/fikra_align_voice.py",
+      "check_pace": "scripts/fikra_check_pace.py",
+      "check_mix": "scripts/fikra_check_mix.py",
+      "vault_indexer": "scripts/fikra_vault_deep_indexer.py",
+      "visual_qa_inspector": "scripts/fikra_visual_qa_inspector.py",
+      "render_gsap": "scripts/fikra_render_gsap.py",
+      "director_prompt_builder": "scripts/fikra_director_prompt_builder.py"
+    }
   }
 }

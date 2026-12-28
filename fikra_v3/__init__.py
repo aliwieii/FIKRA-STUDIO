@@ -1,7 +1,7 @@
-"""FIKRA STUDIO V5.0 PRO — Agent-First Universal Creative Production System."""
+"""FIKRA STUDIO V5.1 PRO ULTIMATE — Agent-First Universal Creative Production System."""
 from pathlib import Path
 
-__version__ = "5.0.0"
+__version__ = "5.1.0"
 
 MODES = (
     "UNIVERSAL_VIDEO_MODE",
