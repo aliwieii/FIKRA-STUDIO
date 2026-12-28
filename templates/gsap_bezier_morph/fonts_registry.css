@@ -1,0 +1,466 @@
+/* FIKRA STUDIO V5.1.1 — Offline Local Arabic Fonts Registry */
+/* All fonts verified via fontTools (28/28 Arabic core, 100% commercial-safe OFL/Apache). */
+
+@font-face {
+  font-family: "Alexandria";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/01_Modern_Geometric_Display/Alexandria%5Bwght%5D.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Changa";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/01_Modern_Geometric_Display/Changa%5Bwght%5D.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Lalezar";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/01_Modern_Geometric_Display/Lalezar-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cairo";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/01_Modern_Geometric_Display/Cairo%5Bslnt%2Cwght%5D.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Kufam";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/01_Modern_Geometric_Display/Kufam-Italic%5Bwght%5D.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Kufam";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/01_Modern_Geometric_Display/Kufam%5Bwght%5D.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Almarai";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/01_Modern_Geometric_Display/Almarai-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Almarai";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/01_Modern_Geometric_Display/Almarai-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Almarai";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/01_Modern_Geometric_Display/Almarai-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Handjet";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/01_Modern_Geometric_Display/Handjet%5BELGR%2CELSH%2Cwght%5D.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Rubik";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/02_Rounded_Friendly_Hooks/Rubik-Italic%5Bwght%5D.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Rubik";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/02_Rounded_Friendly_Hooks/Rubik%5Bwght%5D.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Marhey";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/02_Rounded_Friendly_Hooks/Marhey%5Bwght%5D.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Lemonada";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/02_Rounded_Friendly_Hooks/Lemonada%5Bwght%5D.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Jomhuria";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/02_Rounded_Friendly_Hooks/Jomhuria-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Mada";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/02_Rounded_Friendly_Hooks/Mada%5Bwght%5D.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Amiri";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/03_Editorial_Luxury_Serif/Amiri-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Amiri";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/03_Editorial_Luxury_Serif/Amiri-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Amiri";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/03_Editorial_Luxury_Serif/Amiri-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Mirza";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/03_Editorial_Luxury_Serif/Mirza-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Mirza";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/03_Editorial_Luxury_Serif/Mirza-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Mirza";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/03_Editorial_Luxury_Serif/Mirza-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Harmattan";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/03_Editorial_Luxury_Serif/Harmattan-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Harmattan";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/03_Editorial_Luxury_Serif/Harmattan-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Harmattan";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/03_Editorial_Luxury_Serif/Harmattan-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Badeen Display";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/01_Modern_Geometric_Display/BadeenDisplay-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Baloo Bhaijaan 2";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/02_Rounded_Friendly_Hooks/BalooBhaijaan2%5Bwght%5D.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Playpen Sans Arabic";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/02_Rounded_Friendly_Hooks/PlaypenSansArabic%5Bwght%5D.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "El Messiri";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/03_Editorial_Luxury_Serif/ElMessiri%5Bwght%5D.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Markazi Text";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/03_Editorial_Luxury_Serif/MarkaziText%5Bwght%5D.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Katibeh";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/03_Editorial_Luxury_Serif/Katibeh-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Ruwudu";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/03_Editorial_Luxury_Serif/Ruwudu-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Ruwudu";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/03_Editorial_Luxury_Serif/Ruwudu-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Scheherazade New";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/04_Holy_Quran_Mushaf/ScheherazadeNew-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Scheherazade New";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/04_Holy_Quran_Mushaf/ScheherazadeNew-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Lateef";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/04_Holy_Quran_Mushaf/Lateef-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Lateef";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/04_Holy_Quran_Mushaf/Lateef-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Aref Ruqaa";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/05_Classical_Calligraphy/ArefRuqaa-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Aref Ruqaa";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/05_Classical_Calligraphy/ArefRuqaa-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Aref Ruqaa Ink";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/05_Classical_Calligraphy/ArefRuqaaInk-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Reem Kufi";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/05_Classical_Calligraphy/ReemKufi%5Bwght%5D.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Reem Kufi Fun";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/05_Classical_Calligraphy/ReemKufiFun%5Bwght%5D.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Rakkas";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/05_Classical_Calligraphy/Rakkas-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Qahiri";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/05_Classical_Calligraphy/Qahiri-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Gulzar";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/05_Classical_Calligraphy/Gulzar-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IBM Plex Sans Arabic";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/06_Clean_UI_Subtitles/IBMPlexSansArabic-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IBM Plex Sans Arabic";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/06_Clean_UI_Subtitles/IBMPlexSansArabic-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Readex Pro";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/06_Clean_UI_Subtitles/ReadexPro%5BHEXP%2Cwght%5D.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/06_Clean_UI_Subtitles/Vazirmatn%5Bwght%5D.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Zain";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/06_Clean_UI_Subtitles/Zain-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Zain";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/06_Clean_UI_Subtitles/Zain-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Beiruti";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/06_Clean_UI_Subtitles/Beiruti%5Bwght%5D.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Fustat";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/06_Clean_UI_Subtitles/Fustat%5Bwght%5D.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Tajawal";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/06_Clean_UI_Subtitles/Tajawal-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Tajawal";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/06_Clean_UI_Subtitles/Tajawal-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Tajawal";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/06_Clean_UI_Subtitles/Tajawal-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Noto Sans Arabic";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/06_Clean_UI_Subtitles/NotoSansArabic%5Bwdth%2Cwght%5D.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Noto Naskh Arabic";
+  src: url("file:///home/antigravity/.local/fikra-tools/fonts_vault/06_Clean_UI_Subtitles/NotoNaskhArabic%5Bwght%5D.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

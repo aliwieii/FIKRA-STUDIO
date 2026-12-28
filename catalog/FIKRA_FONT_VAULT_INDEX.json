@@ -1,0 +1,2079 @@
+{
+  "schema_version": "5.1.1",
+  "title": "FIKRA STUDIO V5.1.1 — Arabic Fonts Mega Vault Index (Commercial-Safe)",
+  "total_families": 64,
+  "total_font_files": 84,
+  "commercial_safe_families": 64,
+  "personal_trial_only_count": 0,
+  "rejected_corrupt_or_incomplete": 10,
+  "drive_root_folder_id": "1Lrc6VLmLr2lRX7AQrUCl4mESVXFNt88H",
+  "local_cache_path": "~/.local/fikra-tools/fonts_vault/",
+  "counts_by_category": {
+    "01_Modern_Geometric_Display": 13,
+    "02_Rounded_Friendly_Hooks": 7,
+    "03_Editorial_Luxury_Serif": 7,
+    "04_Holy_Quran_Mushaf": 7,
+    "05_Classical_Calligraphy": 21,
+    "06_Clean_UI_Subtitles": 9
+  },
+  "pairing_presets": {
+    "modern_app_tech": {
+      "title": "Alexandria",
+      "body": "IBM Plex Sans Arabic"
+    },
+    "fast_tiktok_hooks": {
+      "title": "Baloo Bhaijaan 2",
+      "body": "Readex Pro"
+    },
+    "editorial_storytelling": {
+      "title": "El Messiri",
+      "body": "IBM Plex Sans Arabic"
+    },
+    "holy_quran_mushaf": {
+      "title": "Amiri Quran",
+      "body": "Amiri"
+    },
+    "classical_heritage": {
+      "title": "Aref Ruqaa",
+      "body": "Tajawal"
+    },
+    "bold_impact_comparison": {
+      "title": "Lalezar",
+      "body": "Vazirmatn"
+    },
+    "clean_ui_subtitles": {
+      "title": "Fustat",
+      "body": "Zain"
+    }
+  },
+  "families": [
+    {
+      "slug": "alexandria",
+      "name": "Alexandria",
+      "category": "01_Modern_Geometric_Display",
+      "role": "display",
+      "pairing": "IBM Plex Sans Arabic",
+      "license": "SIL OFL 1.1",
+      "commercial_safe": true,
+      "source": "https://github.com/google/fonts/tree/main/ofl/alexandria",
+      "files": [
+        {
+          "filename": "Alexandria[wght].ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/01_Modern_Geometric_Display/Alexandria[wght].ttf",
+          "size_bytes": 332488,
+          "meta": {
+            "family_internal": "Alexandria",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "changa",
+      "name": "Changa",
+      "category": "01_Modern_Geometric_Display",
+      "role": "display",
+      "pairing": "Tajawal",
+      "license": "SIL OFL 1.1",
+      "commercial_safe": true,
+      "source": "https://github.com/google/fonts/tree/main/ofl/changa",
+      "files": [
+        {
+          "filename": "Changa[wght].ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/01_Modern_Geometric_Display/Changa[wght].ttf",
+          "size_bytes": 132140,
+          "meta": {
+            "family_internal": "Changa",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "lalezar",
+      "name": "Lalezar",
+      "category": "01_Modern_Geometric_Display",
+      "role": "display",
+      "pairing": "Readex Pro",
+      "license": "SIL OFL 1.1",
+      "commercial_safe": true,
+      "source": "https://github.com/google/fonts/tree/main/ofl/lalezar",
+      "files": [
+        {
+          "filename": "Lalezar-Regular.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/01_Modern_Geometric_Display/Lalezar-Regular.ttf",
+          "size_bytes": 290016,
+          "meta": {
+            "family_internal": "Lalezar",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "cairo",
+      "name": "Cairo",
+      "category": "01_Modern_Geometric_Display",
+      "role": "display",
+      "pairing": "IBM Plex Sans Arabic",
+      "license": "SIL OFL 1.1",
+      "commercial_safe": true,
+      "source": "https://github.com/google/fonts/tree/main/ofl/cairo",
+      "files": [
+        {
+          "filename": "Cairo[slnt,wght].ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/01_Modern_Geometric_Display/Cairo[slnt,wght].ttf",
+          "size_bytes": 599548,
+          "meta": {
+            "family_internal": "Cairo",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "kufam",
+      "name": "Kufam",
+      "category": "01_Modern_Geometric_Display",
+      "role": "display",
+      "pairing": "IBM Plex Sans Arabic",
+      "license": "SIL OFL 1.1",
+      "commercial_safe": true,
+      "source": "https://github.com/google/fonts/tree/main/ofl/kufam",
+      "files": [
+        {
+          "filename": "Kufam-Italic[wght].ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/01_Modern_Geometric_Display/Kufam-Italic[wght].ttf",
+          "size_bytes": 437568,
+          "meta": {
+            "family_internal": "Kufam",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        },
+        {
+          "filename": "Kufam[wght].ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/01_Modern_Geometric_Display/Kufam[wght].ttf",
+          "size_bytes": 428544,
+          "meta": {
+            "family_internal": "Kufam",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "almarai",
+      "name": "Almarai",
+      "category": "01_Modern_Geometric_Display",
+      "role": "display",
+      "pairing": "Readex Pro",
+      "license": "SIL OFL 1.1",
+      "commercial_safe": true,
+      "source": "https://github.com/google/fonts/tree/main/ofl/almarai",
+      "files": [
+        {
+          "filename": "Almarai-Bold.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/01_Modern_Geometric_Display/Almarai-Bold.ttf",
+          "size_bytes": 156672,
+          "meta": {
+            "family_internal": "Almarai Bold",
+            "weight_class": 700,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        },
+        {
+          "filename": "Almarai-ExtraBold.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/01_Modern_Geometric_Display/Almarai-ExtraBold.ttf",
+          "size_bytes": 168292,
+          "meta": {
+            "family_internal": "Almarai ExtraBold",
+            "weight_class": 800,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        },
+        {
+          "filename": "Almarai-Regular.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/01_Modern_Geometric_Display/Almarai-Regular.ttf",
+          "size_bytes": 152824,
+          "meta": {
+            "family_internal": "Almarai",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "handjet",
+      "name": "Handjet",
+      "category": "01_Modern_Geometric_Display",
+      "role": "display",
+      "pairing": "Alexandria",
+      "license": "SIL OFL 1.1",
+      "commercial_safe": true,
+      "source": "https://github.com/google/fonts/tree/main/ofl/handjet",
+      "files": [
+        {
+          "filename": "Handjet[ELGR,ELSH,wght].ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/01_Modern_Geometric_Display/Handjet[ELGR,ELSH,wght].ttf",
+          "size_bytes": 283912,
+          "meta": {
+            "family_internal": "Handjet",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "rubik",
+      "name": "Rubik",
+      "category": "02_Rounded_Friendly_Hooks",
+      "role": "hook",
+      "pairing": "Readex Pro",
+      "license": "SIL OFL 1.1",
+      "commercial_safe": true,
+      "source": "https://github.com/google/fonts/tree/main/ofl/rubik",
+      "files": [
+        {
+          "filename": "Rubik-Italic[wght].ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/02_Rounded_Friendly_Hooks/Rubik-Italic[wght].ttf",
+          "size_bytes": 354984,
+          "meta": {
+            "family_internal": "Rubik Light",
+            "weight_class": 300,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        },
+        {
+          "filename": "Rubik[wght].ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/02_Rounded_Friendly_Hooks/Rubik[wght].ttf",
+          "size_bytes": 359804,
+          "meta": {
+            "family_internal": "Rubik Light",
+            "weight_class": 300,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "marhey",
+      "name": "Marhey",
+      "category": "02_Rounded_Friendly_Hooks",
+      "role": "hook",
+      "pairing": "Tajawal",
+      "license": "SIL OFL 1.1",
+      "commercial_safe": true,
+      "source": "https://github.com/google/fonts/tree/main/ofl/marhey",
+      "files": [
+        {
+          "filename": "Marhey[wght].ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/02_Rounded_Friendly_Hooks/Marhey[wght].ttf",
+          "size_bytes": 198704,
+          "meta": {
+            "family_internal": "Marhey Light",
+            "weight_class": 300,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "lemonada",
+      "name": "Lemonada",
+      "category": "02_Rounded_Friendly_Hooks",
+      "role": "hook",
+      "pairing": "Almarai",
+      "license": "SIL OFL 1.1",
+      "commercial_safe": true,
+      "source": "https://github.com/google/fonts/tree/main/ofl/lemonada",
+      "files": [
+        {
+          "filename": "Lemonada[wght].ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/02_Rounded_Friendly_Hooks/Lemonada[wght].ttf",
+          "size_bytes": 189204,
+          "meta": {
+            "family_internal": "Lemonada",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "jomhuria",
+      "name": "Jomhuria",
+      "category": "02_Rounded_Friendly_Hooks",
+      "role": "hook",
+      "pairing": "Readex Pro",
+      "license": "SIL OFL 1.1",
+      "commercial_safe": true,
+      "source": "https://github.com/google/fonts/tree/main/ofl/jomhuria",
+      "files": [
+        {
+          "filename": "Jomhuria-Regular.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/02_Rounded_Friendly_Hooks/Jomhuria-Regular.ttf",
+          "size_bytes": 172276,
+          "meta": {
+            "family_internal": "Jomhuria",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "mada",
+      "name": "Mada",
+      "category": "02_Rounded_Friendly_Hooks",
+      "role": "hook",
+      "pairing": "IBM Plex Sans Arabic",
+      "license": "SIL OFL 1.1",
+      "commercial_safe": true,
+      "source": "https://github.com/google/fonts/tree/main/ofl/mada",
+      "files": [
+        {
+          "filename": "Mada[wght].ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/02_Rounded_Friendly_Hooks/Mada[wght].ttf",
+          "size_bytes": 181408,
+          "meta": {
+            "family_internal": "Mada",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "amiri",
+      "name": "Amiri",
+      "category": "03_Editorial_Luxury_Serif",
+      "role": "editorial",
+      "pairing": "IBM Plex Sans Arabic",
+      "license": "SIL OFL 1.1",
+      "commercial_safe": true,
+      "source": "https://github.com/google/fonts/tree/main/ofl/amiri",
+      "files": [
+        {
+          "filename": "Amiri-Bold.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/03_Editorial_Luxury_Serif/Amiri-Bold.ttf",
+          "size_bytes": 413480,
+          "meta": {
+            "family_internal": "Amiri",
+            "weight_class": 700,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        },
+        {
+          "filename": "Amiri-BoldItalic.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/03_Editorial_Luxury_Serif/Amiri-BoldItalic.ttf",
+          "size_bytes": 409692,
+          "meta": {
+            "family_internal": "Amiri",
+            "weight_class": 700,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        },
+        {
+          "filename": "Amiri-Regular.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/03_Editorial_Luxury_Serif/Amiri-Regular.ttf",
+          "size_bytes": 431116,
+          "meta": {
+            "family_internal": "Amiri",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "mirza",
+      "name": "Mirza",
+      "category": "03_Editorial_Luxury_Serif",
+      "role": "editorial",
+      "pairing": "Almarai",
+      "license": "SIL OFL 1.1",
+      "commercial_safe": true,
+      "source": "https://github.com/google/fonts/tree/main/ofl/mirza",
+      "files": [
+        {
+          "filename": "Mirza-Bold.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/03_Editorial_Luxury_Serif/Mirza-Bold.ttf",
+          "size_bytes": 177052,
+          "meta": {
+            "family_internal": "Mirza",
+            "weight_class": 700,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        },
+        {
+          "filename": "Mirza-Medium.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/03_Editorial_Luxury_Serif/Mirza-Medium.ttf",
+          "size_bytes": 177352,
+          "meta": {
+            "family_internal": "Mirza Medium",
+            "weight_class": 500,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        },
+        {
+          "filename": "Mirza-Regular.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/03_Editorial_Luxury_Serif/Mirza-Regular.ttf",
+          "size_bytes": 177820,
+          "meta": {
+            "family_internal": "Mirza",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "harmattan",
+      "name": "Harmattan",
+      "category": "03_Editorial_Luxury_Serif",
+      "role": "editorial",
+      "pairing": "Tajawal",
+      "license": "SIL OFL 1.1",
+      "commercial_safe": true,
+      "source": "https://github.com/google/fonts/tree/main/ofl/harmattan",
+      "files": [
+        {
+          "filename": "Harmattan-Bold.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/03_Editorial_Luxury_Serif/Harmattan-Bold.ttf",
+          "size_bytes": 559624,
+          "meta": {
+            "family_internal": "Harmattan",
+            "weight_class": 700,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        },
+        {
+          "filename": "Harmattan-Medium.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/03_Editorial_Luxury_Serif/Harmattan-Medium.ttf",
+          "size_bytes": 579456,
+          "meta": {
+            "family_internal": "Harmattan Medium",
+            "weight_class": 500,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        },
+        {
+          "filename": "Harmattan-Regular.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/03_Editorial_Luxury_Serif/Harmattan-Regular.ttf",
+          "size_bytes": 573500,
+          "meta": {
+            "family_internal": "Harmattan",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "432--amiri-quran",
+      "name": "Amiri Quran",
+      "category": "04_Holy_Quran_Mushaf",
+      "role": "quran",
+      "pairing": "IBM Plex Sans Arabic",
+      "license": "Open Archive (OFL / Public Domain)",
+      "commercial_safe": true,
+      "source": "https://github.com/mohammadgolamrabbii/Arabic-Fonts-Mega-Archive/tree/main/01_Holy_Quran_Mushaf",
+      "files": [
+        {
+          "filename": "432- Amiri Quran.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/04_Holy_Quran_Mushaf/432- Amiri Quran.ttf",
+          "size_bytes": 213900,
+          "meta": {
+            "family_internal": "Amiri Quran",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "436--amiri-quran",
+      "name": "Amiri Quran",
+      "category": "04_Holy_Quran_Mushaf",
+      "role": "quran",
+      "pairing": "IBM Plex Sans Arabic",
+      "license": "Open Archive (OFL / Public Domain)",
+      "commercial_safe": true,
+      "source": "https://github.com/mohammadgolamrabbii/Arabic-Fonts-Mega-Archive/tree/main/01_Holy_Quran_Mushaf",
+      "files": [
+        {
+          "filename": "436- Amiri-Quran.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/04_Holy_Quran_Mushaf/436- Amiri-Quran.ttf",
+          "size_bytes": 213900,
+          "meta": {
+            "family_internal": "Amiri Quran",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        },
+        {
+          "filename": "AmiriQuran-Regular.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/04_Holy_Quran_Mushaf/AmiriQuran-Regular.ttf",
+          "size_bytes": 136920,
+          "meta": {
+            "family_internal": "Amiri Quran",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "al-majeed-quranic-font_shiped",
+      "name": "Al Majeed Quranic Font",
+      "category": "04_Holy_Quran_Mushaf",
+      "role": "quran",
+      "pairing": "IBM Plex Sans Arabic",
+      "license": "Open Archive (OFL / Public Domain)",
+      "commercial_safe": true,
+      "source": "https://github.com/mohammadgolamrabbii/Arabic-Fonts-Mega-Archive/tree/main/01_Holy_Quran_Mushaf",
+      "files": [
+        {
+          "filename": "Al Majeed Quranic Font_shiped.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/04_Holy_Quran_Mushaf/Al Majeed Quranic Font_shiped.ttf",
+          "size_bytes": 177236,
+          "meta": {
+            "family_internal": "Al Majeed Quranic Font",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "al-qalam-kolkata-qurani-font",
+      "name": "Al Qalam Kolkatta Quranic font",
+      "category": "04_Holy_Quran_Mushaf",
+      "role": "quran",
+      "pairing": "IBM Plex Sans Arabic",
+      "license": "Open Archive (OFL / Public Domain)",
+      "commercial_safe": true,
+      "source": "https://github.com/mohammadgolamrabbii/Arabic-Fonts-Mega-Archive/tree/main/01_Holy_Quran_Mushaf",
+      "files": [
+        {
+          "filename": "Al Qalam Kolkata Qurani font.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/04_Holy_Quran_Mushaf/Al Qalam Kolkata Qurani font.ttf",
+          "size_bytes": 272968,
+          "meta": {
+            "family_internal": "Al Qalam Kolkatta Quranic font",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "al-qalam-quran-2",
+      "name": "Al Qalam Quran 2",
+      "category": "04_Holy_Quran_Mushaf",
+      "role": "quran",
+      "pairing": "IBM Plex Sans Arabic",
+      "license": "Open Archive (OFL / Public Domain)",
+      "commercial_safe": true,
+      "source": "https://github.com/mohammadgolamrabbii/Arabic-Fonts-Mega-Archive/tree/main/01_Holy_Quran_Mushaf",
+      "files": [
+        {
+          "filename": "Al Qalam Quran 2.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/04_Holy_Quran_Mushaf/Al Qalam Quran 2.ttf",
+          "size_bytes": 366260,
+          "meta": {
+            "family_internal": "Al Qalam Quran 2",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "156--dthuluth",
+      "name": "DecoType Thuluth",
+      "category": "05_Classical_Calligraphy",
+      "role": "calligraphy",
+      "pairing": "IBM Plex Sans Arabic",
+      "license": "Open Archive (OFL / Public Domain)",
+      "commercial_safe": true,
+      "source": "https://github.com/mohammadgolamrabbii/Arabic-Fonts-Mega-Archive/tree/main/02_Classical_Calligraphy",
+      "files": [
+        {
+          "filename": "156- Dthuluth.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/05_Classical_Calligraphy/156- Dthuluth.ttf",
+          "size_bytes": 82908,
+          "meta": {
+            "family_internal": "DecoType Thuluth",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": false
+          }
+        }
+      ]
+    },
+    {
+      "slug": "194--ae_tholoth",
+      "name": "ae_Tholoth",
+      "category": "05_Classical_Calligraphy",
+      "role": "calligraphy",
+      "pairing": "IBM Plex Sans Arabic",
+      "license": "Open Archive (OFL / Public Domain)",
+      "commercial_safe": true,
+      "source": "https://github.com/mohammadgolamrabbii/Arabic-Fonts-Mega-Archive/tree/main/02_Classical_Calligraphy",
+      "files": [
+        {
+          "filename": "194- ae_Tholoth.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/05_Classical_Calligraphy/194- ae_Tholoth.ttf",
+          "size_bytes": 120288,
+          "meta": {
+            "family_internal": "ae_Tholoth",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "258--droid-naskh-regular",
+      "name": "Droid Arabic Naskh",
+      "category": "05_Classical_Calligraphy",
+      "role": "calligraphy",
+      "pairing": "IBM Plex Sans Arabic",
+      "license": "Open Archive (OFL / Public Domain)",
+      "commercial_safe": true,
+      "source": "https://github.com/mohammadgolamrabbii/Arabic-Fonts-Mega-Archive/tree/main/02_Classical_Calligraphy",
+      "files": [
+        {
+          "filename": "258- Droid-Naskh-Regular.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/05_Classical_Calligraphy/258- Droid-Naskh-Regular.ttf",
+          "size_bytes": 366760,
+          "meta": {
+            "family_internal": "Droid Arabic Naskh",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "0/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "280--hsn-naskh-farisi",
+      "name": "HSN Naskh farisi",
+      "category": "05_Classical_Calligraphy",
+      "role": "calligraphy",
+      "pairing": "IBM Plex Sans Arabic",
+      "license": "Open Archive (OFL / Public Domain)",
+      "commercial_safe": true,
+      "source": "https://github.com/mohammadgolamrabbii/Arabic-Fonts-Mega-Archive/tree/main/02_Classical_Calligraphy",
+      "files": [
+        {
+          "filename": "280- HSN Naskh farisi.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/05_Classical_Calligraphy/280- HSN Naskh farisi.ttf",
+          "size_bytes": 48684,
+          "meta": {
+            "family_internal": "HSN Naskh farisi",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "282--hsn_naskh",
+      "name": "HSN Naskh",
+      "category": "05_Classical_Calligraphy",
+      "role": "calligraphy",
+      "pairing": "IBM Plex Sans Arabic",
+      "license": "Open Archive (OFL / Public Domain)",
+      "commercial_safe": true,
+      "source": "https://github.com/mohammadgolamrabbii/Arabic-Fonts-Mega-Archive/tree/main/02_Classical_Calligraphy",
+      "files": [
+        {
+          "filename": "282- HSN_Naskh.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/05_Classical_Calligraphy/282- HSN_Naskh.ttf",
+          "size_bytes": 43312,
+          "meta": {
+            "family_internal": "HSN Naskh",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "298--alsamt-diwani",
+      "name": "arbfonts.com - al samt",
+      "category": "05_Classical_Calligraphy",
+      "role": "calligraphy",
+      "pairing": "IBM Plex Sans Arabic",
+      "license": "Open Archive (OFL / Public Domain)",
+      "commercial_safe": true,
+      "source": "https://github.com/mohammadgolamrabbii/Arabic-Fonts-Mega-Archive/tree/main/02_Classical_Calligraphy",
+      "files": [
+        {
+          "filename": "298- alsamt diwani.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/05_Classical_Calligraphy/298- alsamt diwani.ttf",
+          "size_bytes": 668876,
+          "meta": {
+            "family_internal": "arbfonts.com - al samt",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "0/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "325--droid.arabic.kufi_.bold_downloadsoftware.ir_",
+      "name": "Droid Arabic Kufi",
+      "category": "05_Classical_Calligraphy",
+      "role": "calligraphy",
+      "pairing": "IBM Plex Sans Arabic",
+      "license": "Open Archive (OFL / Public Domain)",
+      "commercial_safe": true,
+      "source": "https://github.com/mohammadgolamrabbii/Arabic-Fonts-Mega-Archive/tree/main/02_Classical_Calligraphy",
+      "files": [
+        {
+          "filename": "325- Droid.Arabic.Kufi_.Bold_DownloadSoftware.iR_.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/05_Classical_Calligraphy/325- Droid.Arabic.Kufi_.Bold_DownloadSoftware.iR_.ttf",
+          "size_bytes": 81548,
+          "meta": {
+            "family_internal": "Droid Arabic Kufi",
+            "weight_class": 700,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "0/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "326--droid.arabic.kufi_downloadsoftware.ir_",
+      "name": "Droid Arabic Kufi",
+      "category": "05_Classical_Calligraphy",
+      "role": "calligraphy",
+      "pairing": "IBM Plex Sans Arabic",
+      "license": "Open Archive (OFL / Public Domain)",
+      "commercial_safe": true,
+      "source": "https://github.com/mohammadgolamrabbii/Arabic-Fonts-Mega-Archive/tree/main/02_Classical_Calligraphy",
+      "files": [
+        {
+          "filename": "326- Droid.Arabic.Kufi_DownloadSoftware.iR_.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/05_Classical_Calligraphy/326- Droid.Arabic.Kufi_DownloadSoftware.iR_.ttf",
+          "size_bytes": 81544,
+          "meta": {
+            "family_internal": "Droid Arabic Kufi",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "0/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "327--droid.arabic.naskh_.bold_downloadsoftware.ir_",
+      "name": "Droid Arabic Naskh",
+      "category": "05_Classical_Calligraphy",
+      "role": "calligraphy",
+      "pairing": "IBM Plex Sans Arabic",
+      "license": "Open Archive (OFL / Public Domain)",
+      "commercial_safe": true,
+      "source": "https://github.com/mohammadgolamrabbii/Arabic-Fonts-Mega-Archive/tree/main/02_Classical_Calligraphy",
+      "files": [
+        {
+          "filename": "327- Droid.Arabic.Naskh_.Bold_DownloadSoftware.iR_.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/05_Classical_Calligraphy/327- Droid.Arabic.Naskh_.Bold_DownloadSoftware.iR_.ttf",
+          "size_bytes": 95200,
+          "meta": {
+            "family_internal": "Droid Arabic Naskh",
+            "weight_class": 700,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "0/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "328--droid.arabic.naskh_.regular_downloadsoftware.ir_",
+      "name": "Droid Arabic Naskh",
+      "category": "05_Classical_Calligraphy",
+      "role": "calligraphy",
+      "pairing": "IBM Plex Sans Arabic",
+      "license": "Open Archive (OFL / Public Domain)",
+      "commercial_safe": true,
+      "source": "https://github.com/mohammadgolamrabbii/Arabic-Fonts-Mega-Archive/tree/main/02_Classical_Calligraphy",
+      "files": [
+        {
+          "filename": "328- Droid.Arabic.Naskh_.Regular_DownloadSoftware.iR_.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/05_Classical_Calligraphy/328- Droid.Arabic.Naskh_.Regular_DownloadSoftware.iR_.ttf",
+          "size_bytes": 91340,
+          "meta": {
+            "family_internal": "Droid Arabic Naskh",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "0/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "417--notokufiarabic-bold",
+      "name": "Noto Kufi Arabic",
+      "category": "05_Classical_Calligraphy",
+      "role": "calligraphy",
+      "pairing": "IBM Plex Sans Arabic",
+      "license": "Open Archive (OFL / Public Domain)",
+      "commercial_safe": true,
+      "source": "https://github.com/mohammadgolamrabbii/Arabic-Fonts-Mega-Archive/tree/main/02_Classical_Calligraphy",
+      "files": [
+        {
+          "filename": "417- NotoKufiArabic-Bold.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/05_Classical_Calligraphy/417- NotoKufiArabic-Bold.ttf",
+          "size_bytes": 80080,
+          "meta": {
+            "family_internal": "Noto Kufi Arabic",
+            "weight_class": 700,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "0/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        },
+        {
+          "filename": "NotoKufiArabic[wght].ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/01_Modern_Geometric_Display/NotoKufiArabic[wght].ttf",
+          "size_bytes": 434204,
+          "meta": {
+            "family_internal": "Noto Kufi Arabic",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "437--droid-naskh-regular",
+      "name": "Droid Arabic Naskh",
+      "category": "05_Classical_Calligraphy",
+      "role": "calligraphy",
+      "pairing": "IBM Plex Sans Arabic",
+      "license": "Open Archive (OFL / Public Domain)",
+      "commercial_safe": true,
+      "source": "https://github.com/mohammadgolamrabbii/Arabic-Fonts-Mega-Archive/tree/main/02_Classical_Calligraphy",
+      "files": [
+        {
+          "filename": "437- Droid-Naskh-Regular.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/05_Classical_Calligraphy/437- Droid-Naskh-Regular.ttf",
+          "size_bytes": 366760,
+          "meta": {
+            "family_internal": "Droid Arabic Naskh",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "0/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "474--kufigraph-font",
+      "name": "Kufigraph",
+      "category": "05_Classical_Calligraphy",
+      "role": "calligraphy",
+      "pairing": "IBM Plex Sans Arabic",
+      "license": "Open Archive (OFL / Public Domain)",
+      "commercial_safe": true,
+      "source": "https://github.com/mohammadgolamrabbii/Arabic-Fonts-Mega-Archive/tree/main/02_Classical_Calligraphy",
+      "files": [
+        {
+          "filename": "474- Kufigraph-Font.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/05_Classical_Calligraphy/474- Kufigraph-Font.ttf",
+          "size_bytes": 89364,
+          "meta": {
+            "family_internal": "Kufigraph",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "0/5",
+            "has_gsub": false,
+            "has_gpos": false
+          }
+        }
+      ]
+    },
+    {
+      "slug": "480--droidkufi-regular",
+      "name": "Droid Arabic Kufi",
+      "category": "05_Classical_Calligraphy",
+      "role": "calligraphy",
+      "pairing": "IBM Plex Sans Arabic",
+      "license": "Open Archive (OFL / Public Domain)",
+      "commercial_safe": true,
+      "source": "https://github.com/mohammadgolamrabbii/Arabic-Fonts-Mega-Archive/tree/main/02_Classical_Calligraphy",
+      "files": [
+        {
+          "filename": "480- DroidKufi-Regular.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/05_Classical_Calligraphy/480- DroidKufi-Regular.ttf",
+          "size_bytes": 81224,
+          "meta": {
+            "family_internal": "Droid Arabic Kufi",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "0/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "296--rawafed-zainab",
+      "name": "Rawafed Zainab",
+      "category": "01_Modern_Geometric_Display",
+      "role": "display",
+      "pairing": "IBM Plex Sans Arabic",
+      "license": "Open Archive (OFL / Public Domain)",
+      "commercial_safe": true,
+      "source": "https://github.com/mohammadgolamrabbii/Arabic-Fonts-Mega-Archive/tree/main/03_Modern_Web_Typography",
+      "files": [
+        {
+          "filename": "296- Rawafed Zainab.otf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/01_Modern_Geometric_Display/296- Rawafed Zainab.otf",
+          "size_bytes": 104064,
+          "meta": {
+            "family_internal": "Rawafed Zainab",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "465--almarai-font",
+      "name": "BoutrosAsma",
+      "category": "01_Modern_Geometric_Display",
+      "role": "display",
+      "pairing": "IBM Plex Sans Arabic",
+      "license": "Open Archive (OFL / Public Domain)",
+      "commercial_safe": true,
+      "source": "https://github.com/mohammadgolamrabbii/Arabic-Fonts-Mega-Archive/tree/main/03_Modern_Web_Typography",
+      "files": [
+        {
+          "filename": "465- Almarai-Font.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/01_Modern_Geometric_Display/465- Almarai-Font.ttf",
+          "size_bytes": 140992,
+          "meta": {
+            "family_internal": "BoutrosAsma",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "475--lemonada-bold",
+      "name": "Lemonada",
+      "category": "01_Modern_Geometric_Display",
+      "role": "display",
+      "pairing": "IBM Plex Sans Arabic",
+      "license": "Open Archive (OFL / Public Domain)",
+      "commercial_safe": true,
+      "source": "https://github.com/mohammadgolamrabbii/Arabic-Fonts-Mega-Archive/tree/main/03_Modern_Web_Typography",
+      "files": [
+        {
+          "filename": "475- Lemonada-Bold.otf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/01_Modern_Geometric_Display/475- Lemonada-Bold.otf",
+          "size_bytes": 106180,
+          "meta": {
+            "family_internal": "Lemonada",
+            "weight_class": 700,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "alkalami-regular",
+      "name": "Alkalami",
+      "category": "01_Modern_Geometric_Display",
+      "role": "display",
+      "pairing": "IBM Plex Sans Arabic",
+      "license": "Open Archive (OFL / Public Domain)",
+      "commercial_safe": true,
+      "source": "https://github.com/mohammadgolamrabbii/Arabic-Fonts-Mega-Archive/tree/main/03_Modern_Web_Typography",
+      "files": [
+        {
+          "filename": "Alkalami-Regular.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/01_Modern_Geometric_Display/Alkalami-Regular.ttf",
+          "size_bytes": 145540,
+          "meta": {
+            "family_internal": "Alkalami",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "almarai-light",
+      "name": "Almarai Light",
+      "category": "01_Modern_Geometric_Display",
+      "role": "display",
+      "pairing": "IBM Plex Sans Arabic",
+      "license": "Open Archive (OFL / Public Domain)",
+      "commercial_safe": true,
+      "source": "https://github.com/mohammadgolamrabbii/Arabic-Fonts-Mega-Archive/tree/main/03_Modern_Web_Typography",
+      "files": [
+        {
+          "filename": "Almarai-Light.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/01_Modern_Geometric_Display/Almarai-Light.ttf",
+          "size_bytes": 149480,
+          "meta": {
+            "family_internal": "Almarai Light",
+            "weight_class": 300,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "badeen-display",
+      "name": "Badeen Display",
+      "category": "01_Modern_Geometric_Display",
+      "role": "display",
+      "pairing": "Fustat",
+      "license": "SIL OFL 1.1",
+      "commercial_safe": true,
+      "source": "https://github.com/google/fonts/tree/main/ofl/badeendisplay",
+      "files": [
+        {
+          "filename": "BadeenDisplay-Regular.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/01_Modern_Geometric_Display/BadeenDisplay-Regular.ttf",
+          "size_bytes": 78908,
+          "meta": {
+            "family_internal": "Badeen Display",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "baloo-bhaijaan-2",
+      "name": "Baloo Bhaijaan 2",
+      "category": "02_Rounded_Friendly_Hooks",
+      "role": "hook",
+      "pairing": "Tajawal",
+      "license": "SIL OFL 1.1",
+      "commercial_safe": true,
+      "source": "https://github.com/google/fonts/tree/main/ofl/baloobhaijaan2",
+      "files": [
+        {
+          "filename": "BalooBhaijaan2[wght].ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/02_Rounded_Friendly_Hooks/BalooBhaijaan2[wght].ttf",
+          "size_bytes": 285508,
+          "meta": {
+            "family_internal": "Baloo Bhaijaan 2",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "playpen-sans-arabic",
+      "name": "Playpen Sans Arabic",
+      "category": "02_Rounded_Friendly_Hooks",
+      "role": "hook",
+      "pairing": "IBM Plex Sans Arabic",
+      "license": "SIL OFL 1.1",
+      "commercial_safe": true,
+      "source": "https://github.com/google/fonts/tree/main/ofl/playpensansarabic",
+      "files": [
+        {
+          "filename": "PlaypenSansArabic[wght].ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/02_Rounded_Friendly_Hooks/PlaypenSansArabic[wght].ttf",
+          "size_bytes": 758132,
+          "meta": {
+            "family_internal": "Playpen Sans Arabic",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "el-messiri",
+      "name": "El Messiri",
+      "category": "03_Editorial_Luxury_Serif",
+      "role": "editorial",
+      "pairing": "IBM Plex Sans Arabic",
+      "license": "SIL OFL 1.1",
+      "commercial_safe": true,
+      "source": "https://github.com/google/fonts/tree/main/ofl/elmessiri",
+      "files": [
+        {
+          "filename": "ElMessiri[wght].ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/03_Editorial_Luxury_Serif/ElMessiri[wght].ttf",
+          "size_bytes": 138664,
+          "meta": {
+            "family_internal": "El Messiri",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "markazi-text",
+      "name": "Markazi Text",
+      "category": "03_Editorial_Luxury_Serif",
+      "role": "editorial",
+      "pairing": "Tajawal",
+      "license": "SIL OFL 1.1",
+      "commercial_safe": true,
+      "source": "https://github.com/google/fonts/tree/main/ofl/markazitext",
+      "files": [
+        {
+          "filename": "MarkaziText[wght].ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/03_Editorial_Luxury_Serif/MarkaziText[wght].ttf",
+          "size_bytes": 296896,
+          "meta": {
+            "family_internal": "Markazi Text",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "katibeh",
+      "name": "Katibeh",
+      "category": "03_Editorial_Luxury_Serif",
+      "role": "editorial",
+      "pairing": "IBM Plex Sans Arabic",
+      "license": "SIL OFL 1.1",
+      "commercial_safe": true,
+      "source": "https://github.com/google/fonts/tree/main/ofl/katibeh",
+      "files": [
+        {
+          "filename": "Katibeh-Regular.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/03_Editorial_Luxury_Serif/Katibeh-Regular.ttf",
+          "size_bytes": 189124,
+          "meta": {
+            "family_internal": "Katibeh",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "ruwudu",
+      "name": "Ruwudu",
+      "category": "03_Editorial_Luxury_Serif",
+      "role": "editorial",
+      "pairing": "Readex Pro",
+      "license": "SIL OFL 1.1",
+      "commercial_safe": true,
+      "source": "https://github.com/google/fonts/tree/main/ofl/ruwudu",
+      "files": [
+        {
+          "filename": "Ruwudu-Regular.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/03_Editorial_Luxury_Serif/Ruwudu-Regular.ttf",
+          "size_bytes": 121440,
+          "meta": {
+            "family_internal": "Ruwudu",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        },
+        {
+          "filename": "Ruwudu-Bold.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/03_Editorial_Luxury_Serif/Ruwudu-Bold.ttf",
+          "size_bytes": 123240,
+          "meta": {
+            "family_internal": "Ruwudu",
+            "weight_class": 700,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "scheherazade-new",
+      "name": "Scheherazade New",
+      "category": "04_Holy_Quran_Mushaf",
+      "role": "quran",
+      "pairing": "Amiri",
+      "license": "SIL OFL 1.1",
+      "commercial_safe": true,
+      "source": "https://github.com/google/fonts/tree/main/ofl/scheherazadenew",
+      "files": [
+        {
+          "filename": "ScheherazadeNew-Regular.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/04_Holy_Quran_Mushaf/ScheherazadeNew-Regular.ttf",
+          "size_bytes": 331504,
+          "meta": {
+            "family_internal": "Scheherazade New",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        },
+        {
+          "filename": "ScheherazadeNew-Bold.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/04_Holy_Quran_Mushaf/ScheherazadeNew-Bold.ttf",
+          "size_bytes": 593472,
+          "meta": {
+            "family_internal": "Scheherazade New",
+            "weight_class": 700,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "lateef",
+      "name": "Lateef",
+      "category": "04_Holy_Quran_Mushaf",
+      "role": "quran",
+      "pairing": "Noto Naskh Arabic",
+      "license": "SIL OFL 1.1",
+      "commercial_safe": true,
+      "source": "https://github.com/google/fonts/tree/main/ofl/lateef",
+      "files": [
+        {
+          "filename": "Lateef-Regular.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/04_Holy_Quran_Mushaf/Lateef-Regular.ttf",
+          "size_bytes": 241092,
+          "meta": {
+            "family_internal": "Lateef",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        },
+        {
+          "filename": "Lateef-Bold.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/04_Holy_Quran_Mushaf/Lateef-Bold.ttf",
+          "size_bytes": 243260,
+          "meta": {
+            "family_internal": "Lateef",
+            "weight_class": 700,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "aref-ruqaa",
+      "name": "Aref Ruqaa",
+      "category": "05_Classical_Calligraphy",
+      "role": "calligraphy",
+      "pairing": "Amiri",
+      "license": "SIL OFL 1.1",
+      "commercial_safe": true,
+      "source": "https://github.com/google/fonts/tree/main/ofl/arefruqaa",
+      "files": [
+        {
+          "filename": "ArefRuqaa-Regular.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/05_Classical_Calligraphy/ArefRuqaa-Regular.ttf",
+          "size_bytes": 110696,
+          "meta": {
+            "family_internal": "Aref Ruqaa",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        },
+        {
+          "filename": "ArefRuqaa-Bold.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/05_Classical_Calligraphy/ArefRuqaa-Bold.ttf",
+          "size_bytes": 123852,
+          "meta": {
+            "family_internal": "Aref Ruqaa",
+            "weight_class": 700,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "aref-ruqaa-ink",
+      "name": "Aref Ruqaa Ink",
+      "category": "05_Classical_Calligraphy",
+      "role": "calligraphy",
+      "pairing": "IBM Plex Sans Arabic",
+      "license": "SIL OFL 1.1",
+      "commercial_safe": true,
+      "source": "https://github.com/google/fonts/tree/main/ofl/arefruqaaink",
+      "files": [
+        {
+          "filename": "ArefRuqaaInk-Regular.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/05_Classical_Calligraphy/ArefRuqaaInk-Regular.ttf",
+          "size_bytes": 568056,
+          "meta": {
+            "family_internal": "Aref Ruqaa Ink",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "reem-kufi",
+      "name": "Reem Kufi",
+      "category": "05_Classical_Calligraphy",
+      "role": "calligraphy",
+      "pairing": "Tajawal",
+      "license": "SIL OFL 1.1",
+      "commercial_safe": true,
+      "source": "https://github.com/google/fonts/tree/main/ofl/reemkufi",
+      "files": [
+        {
+          "filename": "ReemKufi[wght].ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/05_Classical_Calligraphy/ReemKufi[wght].ttf",
+          "size_bytes": 127152,
+          "meta": {
+            "family_internal": "Reem Kufi",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "reem-kufi-fun",
+      "name": "Reem Kufi Fun",
+      "category": "05_Classical_Calligraphy",
+      "role": "calligraphy",
+      "pairing": "Readex Pro",
+      "license": "SIL OFL 1.1",
+      "commercial_safe": true,
+      "source": "https://github.com/google/fonts/tree/main/ofl/reemkufifun",
+      "files": [
+        {
+          "filename": "ReemKufiFun[wght].ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/05_Classical_Calligraphy/ReemKufiFun[wght].ttf",
+          "size_bytes": 176328,
+          "meta": {
+            "family_internal": "Reem Kufi Fun",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "rakkas",
+      "name": "Rakkas",
+      "category": "05_Classical_Calligraphy",
+      "role": "calligraphy",
+      "pairing": "Cairo",
+      "license": "SIL OFL 1.1",
+      "commercial_safe": true,
+      "source": "https://github.com/google/fonts/tree/main/ofl/rakkas",
+      "files": [
+        {
+          "filename": "Rakkas-Regular.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/05_Classical_Calligraphy/Rakkas-Regular.ttf",
+          "size_bytes": 146824,
+          "meta": {
+            "family_internal": "Rakkas",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "qahiri",
+      "name": "Qahiri",
+      "category": "05_Classical_Calligraphy",
+      "role": "calligraphy",
+      "pairing": "IBM Plex Sans Arabic",
+      "license": "SIL OFL 1.1",
+      "commercial_safe": true,
+      "source": "https://github.com/google/fonts/tree/main/ofl/qahiri",
+      "files": [
+        {
+          "filename": "Qahiri-Regular.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/05_Classical_Calligraphy/Qahiri-Regular.ttf",
+          "size_bytes": 40728,
+          "meta": {
+            "family_internal": "Qahiri",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "gulzar",
+      "name": "Gulzar",
+      "category": "05_Classical_Calligraphy",
+      "role": "calligraphy",
+      "pairing": "Amiri",
+      "license": "SIL OFL 1.1",
+      "commercial_safe": true,
+      "source": "https://github.com/google/fonts/tree/main/ofl/gulzar",
+      "files": [
+        {
+          "filename": "Gulzar-Regular.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/05_Classical_Calligraphy/Gulzar-Regular.ttf",
+          "size_bytes": 963496,
+          "meta": {
+            "family_internal": "Gulzar",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "ibm-plex-sans-arabic",
+      "name": "IBM Plex Sans Arabic",
+      "category": "06_Clean_UI_Subtitles",
+      "role": "ui_body",
+      "pairing": "Alexandria",
+      "license": "SIL OFL 1.1",
+      "commercial_safe": true,
+      "source": "https://github.com/google/fonts/tree/main/ofl/ibmplexsansarabic",
+      "files": [
+        {
+          "filename": "IBMPlexSansArabic-Regular.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/06_Clean_UI_Subtitles/IBMPlexSansArabic-Regular.ttf",
+          "size_bytes": 235924,
+          "meta": {
+            "family_internal": "IBM Plex Sans Arabic",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        },
+        {
+          "filename": "IBMPlexSansArabic-Bold.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/06_Clean_UI_Subtitles/IBMPlexSansArabic-Bold.ttf",
+          "size_bytes": 246992,
+          "meta": {
+            "family_internal": "IBM Plex Sans Arabic",
+            "weight_class": 700,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "readex-pro",
+      "name": "Readex Pro",
+      "category": "06_Clean_UI_Subtitles",
+      "role": "ui_body",
+      "pairing": "Changa",
+      "license": "SIL OFL 1.1",
+      "commercial_safe": true,
+      "source": "https://github.com/google/fonts/tree/main/ofl/readexpro",
+      "files": [
+        {
+          "filename": "ReadexPro[HEXP,wght].ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/06_Clean_UI_Subtitles/ReadexPro[HEXP,wght].ttf",
+          "size_bytes": 278544,
+          "meta": {
+            "family_internal": "Readex Pro",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "vazirmatn",
+      "name": "Vazirmatn",
+      "category": "06_Clean_UI_Subtitles",
+      "role": "ui_body",
+      "pairing": "Lalezar",
+      "license": "SIL OFL 1.1",
+      "commercial_safe": true,
+      "source": "https://github.com/google/fonts/tree/main/ofl/vazirmatn",
+      "files": [
+        {
+          "filename": "Vazirmatn[wght].ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/06_Clean_UI_Subtitles/Vazirmatn[wght].ttf",
+          "size_bytes": 241328,
+          "meta": {
+            "family_internal": "Vazirmatn",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "zain",
+      "name": "Zain",
+      "category": "06_Clean_UI_Subtitles",
+      "role": "ui_body",
+      "pairing": "Alexandria",
+      "license": "SIL OFL 1.1",
+      "commercial_safe": true,
+      "source": "https://github.com/google/fonts/tree/main/ofl/zain",
+      "files": [
+        {
+          "filename": "Zain-Regular.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/06_Clean_UI_Subtitles/Zain-Regular.ttf",
+          "size_bytes": 188468,
+          "meta": {
+            "family_internal": "Zain",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        },
+        {
+          "filename": "Zain-Bold.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/06_Clean_UI_Subtitles/Zain-Bold.ttf",
+          "size_bytes": 189816,
+          "meta": {
+            "family_internal": "Zain",
+            "weight_class": 700,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "beiruti",
+      "name": "Beiruti",
+      "category": "06_Clean_UI_Subtitles",
+      "role": "ui_body",
+      "pairing": "El Messiri",
+      "license": "SIL OFL 1.1",
+      "commercial_safe": true,
+      "source": "https://github.com/google/fonts/tree/main/ofl/beiruti",
+      "files": [
+        {
+          "filename": "Beiruti[wght].ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/06_Clean_UI_Subtitles/Beiruti[wght].ttf",
+          "size_bytes": 678740,
+          "meta": {
+            "family_internal": "Beiruti",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "fustat",
+      "name": "Fustat",
+      "category": "06_Clean_UI_Subtitles",
+      "role": "ui_body",
+      "pairing": "Reem Kufi",
+      "license": "SIL OFL 1.1",
+      "commercial_safe": true,
+      "source": "https://github.com/google/fonts/tree/main/ofl/fustat",
+      "files": [
+        {
+          "filename": "Fustat[wght].ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/06_Clean_UI_Subtitles/Fustat[wght].ttf",
+          "size_bytes": 172620,
+          "meta": {
+            "family_internal": "Fustat",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "tajawal",
+      "name": "Tajawal",
+      "category": "06_Clean_UI_Subtitles",
+      "role": "ui_body",
+      "pairing": "Cairo",
+      "license": "SIL OFL 1.1",
+      "commercial_safe": true,
+      "source": "https://github.com/google/fonts/tree/main/ofl/tajawal",
+      "files": [
+        {
+          "filename": "Tajawal-Regular.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/06_Clean_UI_Subtitles/Tajawal-Regular.ttf",
+          "size_bytes": 60364,
+          "meta": {
+            "family_internal": "Tajawal",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        },
+        {
+          "filename": "Tajawal-Bold.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/06_Clean_UI_Subtitles/Tajawal-Bold.ttf",
+          "size_bytes": 59988,
+          "meta": {
+            "family_internal": "Tajawal",
+            "weight_class": 700,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        },
+        {
+          "filename": "Tajawal-ExtraBold.ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/06_Clean_UI_Subtitles/Tajawal-ExtraBold.ttf",
+          "size_bytes": 59648,
+          "meta": {
+            "family_internal": "Tajawal ExtraBold",
+            "weight_class": 800,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "noto-sans-arabic",
+      "name": "Noto Sans Arabic",
+      "category": "06_Clean_UI_Subtitles",
+      "role": "ui_body",
+      "pairing": "Noto Kufi Arabic",
+      "license": "SIL OFL 1.1",
+      "commercial_safe": true,
+      "source": "https://github.com/google/fonts/tree/main/ofl/notosansarabic",
+      "files": [
+        {
+          "filename": "NotoSansArabic[wdth,wght].ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/06_Clean_UI_Subtitles/NotoSansArabic[wdth,wght].ttf",
+          "size_bytes": 844676,
+          "meta": {
+            "family_internal": "Noto Sans Arabic",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    },
+    {
+      "slug": "noto-naskh-arabic",
+      "name": "Noto Naskh Arabic",
+      "category": "06_Clean_UI_Subtitles",
+      "role": "ui_body",
+      "pairing": "Amiri",
+      "license": "SIL OFL 1.1",
+      "commercial_safe": true,
+      "source": "https://github.com/google/fonts/tree/main/ofl/notonaskharabic",
+      "files": [
+        {
+          "filename": "NotoNaskhArabic[wght].ttf",
+          "path": "/home/antigravity/.local/fikra-tools/fonts_vault/06_Clean_UI_Subtitles/NotoNaskhArabic[wght].ttf",
+          "size_bytes": 307592,
+          "meta": {
+            "family_internal": "Noto Naskh Arabic",
+            "weight_class": 400,
+            "arabic_core": "28/28",
+            "hamzas": "6/6",
+            "digits": "10/10",
+            "tashkeel": "5/5",
+            "has_gsub": true,
+            "has_gpos": true
+          }
+        }
+      ]
+    }
+  ]
+}

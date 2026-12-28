@@ -1,7 +1,7 @@
 {
   "name": "FIKRA STUDIO",
-  "version": "5.1.0",
-  "identity": "AGENT-FIRST UNIVERSAL CREATIVE PRODUCTION SYSTEM (V5.1 PRO ULTIMATE — DEEP VAULT, GSAP BEZIER & STRICT QA)",
+  "version": "5.1.1",
+  "identity": "AGENT-FIRST UNIVERSAL CREATIVE PRODUCTION SYSTEM (V5.1.1 PRO ULTIMATE — ARABIC FONTS MEGA VAULT)",
   "branch": "main",
   "source_of_truth": "AGENTS.md",
   "agent_routers": {
@@ -58,7 +58,7 @@
     "html_gallery": "03_STYLE_LIBRARY/FIKRA_STYLE_GALLERY_V33.html",
     "naming_map": "FIKRA_STYLE_NAMING_MAP.md"
   },
-  "release_tag": "v5.1.0",
+  "release_tag": "v5.1.1",
   "v3_4_upgrades": {
     "motion_craft_catalog": "03_STYLE_LIBRARY/MOTION_CRAFT_AND_REEL_PRESETS_V34.json",
     "motion_craft_module": "fikra_v3/motion_craft.py",

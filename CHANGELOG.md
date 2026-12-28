@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented here.
 
+## [5.1.1] — 2026-12-28 (Branch: `main`)
+### Added (Arabic Fonts Mega Vault & Official GitHub Release)
+- **Arabic Fonts Mega Vault (`64` verified commercial-safe families / `84` files):** Curated OFL/Apache/Open Archive fonts across 6 categories (`01_Modern_Geometric_Display`..`06_Clean_UI_Subtitles`) validated via `fontTools` (`28/28` Arabic core letters, hamzas, digits & `5/5` tashkeel; `10` incomplete fonts rejected, `0` Trial/Personal mixed into commercial folders).
+- **Catalog & Offline Specimen:** Added `catalog/FIKRA_FONT_VAULT_INDEX.json`, `catalog/FIKRA_FONT_GUIDE.md`, `catalog/qa_arabic_fonts_specimen.png` (Playwright/Chromium visual comparison sheet), and `templates/gsap_bezier_morph/fonts_registry.css` (`58` offline `@font-face` rules).
+- **Mandatory Font Diversity Policy:** Updated `templates/gsap_bezier_morph/index.html` and `MUSE_V51_DIRECTOR_MANUAL.md` to enforce role-based title/body pairings instead of defaulting solely to `Cairo`.
+
 ## [5.1.0] — 2026-12-28 (Branch: `main`)
 ### Added & Upgraded (Deep Vault Index, GSAP 16-Segment Bézier, Audio/Pace/Visual QA Gates & Muse Manual)
 - **Smart Descriptive Vault Deep Index (`catalog/FIKRA_VAULT_DEEP_INDEX.json` + `catalog/FIKRA_VAULT_GUIDE.md`):** Indexed **6,702 assets** (5,215 MediaFire 6300 + 1,462 `SFX_MASTER_INDEX_V4` + 25 local offline CC0 SFX) with explicit `visual_description_ar`, `how_to_use`, `best_use_cases`, `forbidden_uses`, and `channel_safety.fikra_ai0_safe` (6,604 safe / 98 independent-only; zero deletions from Drive).

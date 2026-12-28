@@ -74,5 +74,16 @@ ls -lh catalog/FIKRA_VAULT_DEEP_INDEX.json catalog/FIKRA_VAULT_GUIDE.md
 - **مستودع GitHub:** `https://github.com/aliwieii/FIKRA-STUDIO`
 - **مجلد جذر الاستوديو (`فكرة استوديو`):** `1ECUNlkRilycxvMg5e46HET3JnE43ZmGK`
 - **مستند الخزنة الحية (`تحديث #6 — V5.1 PRO ULTIMATE`):** `18ZfFlNHcU9qTJN6Esjs7uIfahBK0WhEft5VyxG1S7mE`
+- **مكتبة الخطوط العربية الضخمة (`09_مكتبة_الخطوط_العربية_الضخمة`):** `1Lrc6VLmLr2lRX7AQrUCl4mESVXFNt88H`
 - **خزينة MediaFire (5,215 ملف — ممنوع الحذف):** `1hwIr4rvxZvgwKZUf_RRgLm-9ANhHllbo`
 - **مكتبة المؤثرات الصوتية CC0 (1,403 ملف):** `1UBwI2goyftQaNriy4RNx0iDELHaC2m93`
+
+## 5. قاعدة التنوّع الإلزامي للخطوط العربية (V5.1.1 — ممنوع الاعتماد على `Cairo` وحده)
+اقرأ `catalog/FIKRA_FONT_VAULT_INDEX.json` و`catalog/FIKRA_FONT_GUIDE.md` وعاين `catalog/qa_arabic_fonts_specimen.png` قبل اختيار أي خط. يُربط `templates/gsap_bezier_morph/fonts_registry.css` للعمل **100% أوفلاين** بدون CDN:
+- **تقنية وتطبيقات (`واصل`):** `Alexandria` للعنوان + `IBM Plex Sans Arabic` للنص
+- **هوكات سريعة وأرقام:** `Baloo Bhaijaan 2` أو `Lalezar` + `Readex Pro` أو `Vazirmatn`
+- **قصص وتحرير:** `El Messiri` أو `Markazi Text` + `IBM Plex Sans Arabic`
+- **قرآن كريم فقط:** `Amiri Quran` + `Amiri` / `Scheherazade New`
+- **خط عربي أصيل:** `Aref Ruqaa` / `Reem Kufi` / `Rakkas` + `Tajawal`
+- **ترجمات وواجهات نظيفة:** `Fustat` + `Zain` / `Beiruti`
+

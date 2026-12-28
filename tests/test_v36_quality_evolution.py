@@ -23,7 +23,7 @@ class TestV36QualityEvolution(unittest.TestCase):
         self.root = repo_root()
 
     def test_conflict_a_no_music_across_all_nine_modes(self):
-        self.assertEqual(__version__, "5.1.0")
+        self.assertEqual(__version__, "5.1.1")
         self.assertEqual(len(MODES), 9)
         for mode in MODES:
             st = create_project_state(f"PRJ-{mode[:6]}", "اختبار الوضع", mode=mode)

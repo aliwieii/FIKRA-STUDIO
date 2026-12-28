@@ -1,6 +1,6 @@
 # FIKRA STUDIO — Automated Test Results
 
-- Version: 5.1.0
+- Version: 5.1.1
 - Verification date: 2026-12-28
 - Test cases: 72
 - Automated test suite: **72/72 passed**
