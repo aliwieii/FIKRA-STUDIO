@@ -76,6 +76,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--tolerance", type=float, default=None, help="Override LUFS tolerance")
     parser.add_argument("--voice-lufs", type=float, default=None, help="Optional isolated voice track LUFS")
     parser.add_argument("--sfx-lufs", type=float, default=None, help="Optional isolated SFX bed LUFS")
+    parser.add_argument("--quran-silence-check", action="append", default=[], metavar="START:END",
+                        help="Verify digital silence (<= -90.5 dB) over SFX bus during Quran recitation seconds")
     parser.add_argument("--out", default=None, help="Optional JSON report path")
     parser.add_argument("--strict", action="store_true", help="Exit 1 if any check fails")
     args = parser.parse_args(argv)
@@ -94,6 +96,25 @@ def main(argv: list[str] | None = None) -> int:
         "not_silent": not bool(metrics["is_digital_silence"]),
     }
 
+    quran_segments = []
+    for rng in args.quran_silence_check:
+        try:
+            s_str, e_str = rng.split(":")
+            s_t, e_t = float(s_str), float(e_str)
+        except ValueError:
+            raise SystemExit(f"Invalid --quran-silence-check format '{rng}', expected START:END")
+        seg_r = subprocess.run(
+            ["ffmpeg", "-ss", str(s_t), "-to", str(e_t), "-i", str(Path(args.media).resolve()),
+             "-af", "volumedetect", "-f", "null", "-"],
+            capture_output=True, text=True,
+        )
+        mm = re.search(r"mean_volume:\s*([-\d.inf]+)\s*dB", seg_r.stderr)
+        seg_db = mm.group(1) if mm else "unknown"
+        ok = seg_db == "-inf" or (seg_db not in ("unknown",) and float(seg_db) <= -90.5)
+        quran_segments.append({"range_s": [s_t, e_t], "mean_volume_db": seg_db, "silent_ok": ok})
+    if quran_segments:
+        checks["quran_digital_silence_ok"] = all(q["silent_ok"] for q in quran_segments)
+
     separation_db = None
     if args.voice_lufs is not None and args.sfx_lufs is not None:
         separation_db = round(args.voice_lufs - args.sfx_lufs, 2)
@@ -107,6 +128,7 @@ def main(argv: list[str] | None = None) -> int:
         "tolerance_lufs": tol,
         "checks": checks,
         "metrics": metrics,
+        "quran_silence_segments": quran_segments,
         "voice_sfx_separation_db": separation_db,
         "music_policy": "ZERO MUSIC / ZERO NASHEED / SILENCE OVER QURAN",
     }
