@@ -1,0 +1,553 @@
+{
+  "schema_version": "1.0.0",
+  "generated_from": "/home/antigravity/fikra-tools-14",
+  "generated_date": "2026-12-29",
+  "fikra_global_guardrails": {
+    "zero_music": true,
+    "zero_nasheed": true,
+    "quran_digital_silence_db": -91,
+    "rtl_no_char_split": true,
+    "agpl_isolation_required": [
+      "14_openmontage"
+    ],
+    "paywall_bypass_forbidden": [
+      "04_anything-to-notebooklm"
+    ],
+    "forbidden_flags": [
+      "--music",
+      "music-sourcing-and-license.md",
+      "ai-music-album",
+      "venice-audio-music",
+      "acestep",
+      "lyria",
+      "music-to-video"
+    ]
+  },
+  "mode_routing": {
+    "UNIVERSAL_VIDEO_MODE": [
+      "07_video-shotcraft",
+      "08_openmotion",
+      "10_remotion-skills",
+      "11_ffmpeg-skill",
+      "12_herk-edit-kit",
+      "14_openmontage"
+    ],
+    "FIKRA_CHANNEL_MODE": [
+      "01_claude-video",
+      "05_youtube-agent-skill",
+      "06_instagram-agent-skill",
+      "07_video-shotcraft",
+      "10_remotion-skills",
+      "11_ffmpeg-skill",
+      "12_herk-edit-kit",
+      "13_claude-shorts"
+    ],
+    "QURAN_MODE": [
+      "11_ffmpeg-skill",
+      "10_remotion-skills"
+    ],
+    "PODCAST_SHORT_MODE": [
+      "05_youtube-agent-skill",
+      "11_ffmpeg-skill",
+      "12_herk-edit-kit",
+      "13_claude-shorts"
+    ],
+    "LOGO_ANIMATION_MODE": [
+      "07_video-shotcraft",
+      "10_remotion-skills",
+      "12_herk-edit-kit"
+    ],
+    "PROMPT_ONLY_MODE": [
+      "05_youtube-agent-skill",
+      "06_instagram-agent-skill",
+      "07_video-shotcraft",
+      "09_stickman-video-director"
+    ],
+    "REFERENCE_AUDIT_MODE": [
+      "01_claude-video",
+      "02_apify-mcp-server",
+      "03_youtube-mcp-server",
+      "04_anything-to-notebooklm"
+    ],
+    "VISUAL_UPGRADE_MODE": [
+      "01_claude-video",
+      "07_video-shotcraft",
+      "08_openmotion",
+      "12_herk-edit-kit",
+      "14_openmontage"
+    ],
+    "STICKMAN_COMEDY_MODE": [
+      "09_stickman-video-director",
+      "11_ffmpeg-skill",
+      "06_instagram-agent-skill"
+    ]
+  },
+  "deep_contents": {
+    "01_claude-video": {
+      "skills": [
+        "watch"
+      ],
+      "entry": "skills/watch/SKILL.md",
+      "engines": [
+        "local (yt-dlp + ffmpeg + captions/whisper)",
+        "gemini (optional GEMINI_API_KEY)"
+      ],
+      "license": "MIT"
+    },
+    "02_apify-mcp-server": {
+      "package": "@apify/actors-mcp-server",
+      "node_min": ">=22.0.0",
+      "env_required": [
+        "APIFY_TOKEN"
+      ],
+      "dev_skills": [
+        "bug-triage",
+        "creating-mcp-agent-evals",
+        "dig"
+      ],
+      "license": "MIT"
+    },
+    "03_youtube-mcp-server": {
+      "package": "zubeid-youtube-mcp-server",
+      "env_required": [
+        "YOUTUBE_API_KEY"
+      ],
+      "capabilities": [
+        "video_stats",
+        "channel_stats",
+        "transcripts",
+        "shorts_management",
+        "analytics"
+      ],
+      "license": "MIT"
+    },
+    "04_anything-to-notebooklm": {
+      "skills": [
+        "qiaomu-anything-to-notebooklm"
+      ],
+      "warning": "Contains paywall-bypass notes in Chinese README (forbidden). Requires local Chrome login. Clean English alt: PleasePrompto/notebooklm-skill (MIT).",
+      "license": "MIT"
+    },
+    "05_youtube-agent-skill": {
+      "skills_count": 11,
+      "skills": [
+        "yt-audit",
+        "yt-chapters",
+        "yt-comment",
+        "yt-edit",
+        "yt-package",
+        "yt-plan",
+        "yt-retention",
+        "yt-script",
+        "yt-seo",
+        "yt-shorts",
+        "yt-viral"
+      ],
+      "api_key_required": false,
+      "license": "MIT"
+    },
+    "06_instagram-agent-skill": {
+      "skills_count": 13,
+      "skills": [
+        "ig-audit",
+        "ig-caption",
+        "ig-carousel",
+        "ig-comment",
+        "ig-dm",
+        "ig-human",
+        "ig-plan",
+        "ig-profile",
+        "ig-reel",
+        "ig-reply",
+        "ig-repurpose",
+        "ig-story",
+        "ig-viral"
+      ],
+      "api_key_required": false,
+      "license": "MIT"
+    },
+    "07_video-shotcraft": {
+      "total_shot_cards": 124,
+      "categories_count": 10,
+      "shot_categories": {
+        "camera": [
+          "basic-3d-scene.md",
+          "crash-zoom-punch.md",
+          "cursor-flyover.md",
+          "depth-layer-moves.md",
+          "graze-face-tour.md",
+          "overhead-camera-moves.md",
+          "space-camera-moves.md",
+          "steep-tilt-glide.md",
+          "tension-camera-moves.md",
+          "terminal-3d.md"
+        ],
+        "data": [
+          "before-after-slider-scrub.md",
+          "chart-live-moves.md",
+          "gauge-readout-moves.md",
+          "scroll-brake-moves.md",
+          "timeline-travel.md"
+        ],
+        "effects": [
+          "assemble-then-type-flyin.md",
+          "aurora-bloom-bg-flip.md",
+          "brand-frame-snap.md",
+          "fui-hud-moves.md",
+          "glow-flyline-moves.md",
+          "icon-performance-moves.md",
+          "impact-feedback.md",
+          "light-play-moves.md",
+          "radial-ripple-phone-chips.md",
+          "riso-print-hits.md",
+          "scan-bracket-sweep.md",
+          "scanline-annotate-focus.md",
+          "scanline-assemble-flyin.md",
+          "slam-entrance-moves.md",
+          "spotlight-sweep-moves.md"
+        ],
+        "interaction": [
+          "autolayout-gap-dial.md",
+          "canvas-materialize-moves.md",
+          "chip-grid-single-select-blackout.md",
+          "collab-cursor-moves.md",
+          "glass-pill-dictation-typing.md",
+          "hashtag-to-pill-materialize.md",
+          "picker-carousel-feature-cycle.md",
+          "segmented-thumb-hero.md",
+          "theme-switch-moves.md",
+          "type-and-filter.md",
+          "voice-waveform-live.md"
+        ],
+        "opening": [
+          "brand-ink-open.md",
+          "crane-rise-reveal.md",
+          "dataviz-landscape-open.md",
+          "fracture.md",
+          "icon-field-colorize.md",
+          "letterspace-materialize.md",
+          "magician-card-flourish.md",
+          "orbit-ring-title-open.md",
+          "spotlight-hero-card.md",
+          "stroke-segment-build.md",
+          "text-as-mask.md"
+        ],
+        "outro": [
+          "grain-dissolve.md",
+          "logo-shrink-wordmark-lockup.md",
+          "neon-triple-marquee.md",
+          "outro-group-photo-launch.md",
+          "ui-strip-away-outro.md",
+          "ui-to-brand-morph.md"
+        ],
+        "rhythm": [
+          "beat-cut-moves.md",
+          "beat-step-list-theme-cycle.md",
+          "panel-grid-moves.md",
+          "quad-split-parallel-scenes.md",
+          "rhythm-interrupt-moves.md",
+          "sakuga-timing-shift.md",
+          "speed-ramp-freeze.md",
+          "trailer-grammar-moves.md"
+        ],
+        "transition": [
+          "bottom-push-stack-wipe.md",
+          "card-flip-reveal.md",
+          "card-flock-tumble.md",
+          "circle-match-iris.md",
+          "gradient-transition.md",
+          "line-carry-transition.md",
+          "mosaic-reframe.md",
+          "page-turn-transitions.md",
+          "print-texture-transitions.md",
+          "shot-transitions.md",
+          "tear-streak-transitions.md",
+          "transition-hidden-cut.md",
+          "transition-travel.md",
+          "white-flash-logo-simplify-cut.md",
+          "wipe-transitions.md"
+        ],
+        "typography": [
+          "blur-slide.md",
+          "brace-expand.md",
+          "countdown-arc-scatter.md",
+          "document-typewriter-reveal.md",
+          "flying-words.md",
+          "glitch-cycle.md",
+          "gradient-word-sweep.md",
+          "lead-word-zoom-assemble.md",
+          "marker-underline-title.md",
+          "outline-word-fill.md",
+          "paper-title-card.md",
+          "pill-chip-slot-cycle-handled.md",
+          "pill-slot-cycle.md",
+          "text-column-converge.md",
+          "title-demote-to-label.md",
+          "type-assembly-moves.md",
+          "type-entrance-moves.md",
+          "type-rhythm-sync.md",
+          "typewriter-moves.md",
+          "vertical-word-roll-blur-cycle.md",
+          "word-relay-filmstrip.md",
+          "word-relay-geometry.md"
+        ],
+        "ui-entrance": [
+          "avatar-bracket-carousel.md",
+          "bezier-source-converge-merge.md",
+          "card-stack.md",
+          "carousel-3d.md",
+          "cloner-depth-echo.md",
+          "deck-deal-flyin.md",
+          "doc-park-left-pill-deal.md",
+          "draw-svg-trace.md",
+          "element-body-moves.md",
+          "integration-hub-map.md",
+          "list-reveal.md",
+          "list-stack-press.md",
+          "neon-frame-forerun.md",
+          "neon-frame-orbit-drop.md",
+          "page-waterfall-wall.md",
+          "product-card-progressive-assemble.md",
+          "radial-wave.md",
+          "research-card-stack-scroll.md",
+          "row-embed.md",
+          "value-stagger-gradient.md",
+          "wall-reveal-moves.md"
+        ]
+      },
+      "sequences": [
+        "promo-energy-arc.md"
+      ],
+      "has_arabic_readme": true,
+      "forbidden_workflows": [
+        "BGM selection in references/sound-design.md"
+      ],
+      "license": "Apache-2.0"
+    },
+    "08_openmotion": {
+      "node_min": ">=22.18.0",
+      "templates": [
+        "decision-tree",
+        "filmstrips",
+        "nyt-graph",
+        "openmotion-welcome",
+        "product-promo"
+      ],
+      "unique_skills_count": 416,
+      "music_excluded_skills": [
+        "ai-music-album",
+        "venice-audio-music"
+      ],
+      "safe_skills_count": 414,
+      "license": "Apache-2.0"
+    },
+    "09_stickman-video-director": {
+      "skills": [
+        "directing-stickman-videos"
+      ],
+      "engines": {
+        "A_model": "Storyboards & video-model prompts/clips (pairs well with Muse Video 2)",
+        "B_code": "Pure local FFmpeg autopilot (B1-B10, including zero-API styles B3/B7/B9)"
+      },
+      "references_count": 108,
+      "music_excluded_refs": [
+        "music-sourcing-and-license.md"
+      ],
+      "license": "MIT"
+    },
+    "10_remotion-skills": {
+      "skills_count": 14,
+      "skills": [
+        "remotion-best-practices",
+        "remotion-captions",
+        "remotion-create",
+        "remotion-docs",
+        "remotion-elements",
+        "remotion-interactivity",
+        "remotion-license",
+        "remotion-maps",
+        "remotion-markup",
+        "remotion-multimedia",
+        "remotion-render",
+        "remotion-saas",
+        "remotion-studio",
+        "remotion-upgrade"
+      ],
+      "license": "NO_LICENSE_FILE (Remotion renderer license applies: free for individuals & teams <= 3)"
+    },
+    "11_ffmpeg-skill": {
+      "skills": [
+        "ffmpeg-skill"
+      ],
+      "capabilities": [
+        "cut/join/crossfade",
+        "face-tracking 9:16",
+        "auto captions",
+        "pause/um removal",
+        "loudnorm -14 LUFS",
+        "platform presets (tiktok/reels/shorts/youtube)",
+        "multi-take EDL"
+      ],
+      "forbidden_flags": [
+        "--music"
+      ],
+      "license": "MIT"
+    },
+    "12_herk-edit-kit": {
+      "node_min": ">=22",
+      "skills_count": 15,
+      "skills": [
+        "cut-mistakes",
+        "cut-silences",
+        "edit-video",
+        "gsap",
+        "hyperframes",
+        "hyperframes-cli",
+        "hyperframes-registry",
+        "hyperframes-video-beats",
+        "make-a-video",
+        "motion-showreel",
+        "short-form-edit",
+        "short-form-video",
+        "style-library",
+        "video-storytelling",
+        "website-to-hyperframes"
+      ],
+      "style_library": [
+        "01-vox-explainer",
+        "02-kallaway",
+        "_blueprint"
+      ],
+      "style_templates": [
+        "dark-graph-paper-template",
+        "left-glass-popout"
+      ],
+      "key_guide": "MOTION_PHILOSOPHY.md",
+      "license": "MIT"
+    },
+    "13_claude-shorts": {
+      "skills": [
+        "shorts"
+      ],
+      "scripts": [
+        "compute_reframe.py",
+        "detect_content.py",
+        "detect_gpu.sh",
+        "export.sh",
+        "preflight.sh",
+        "snap_boundaries.py",
+        "transcribe.py",
+        "validate.sh"
+      ],
+      "references": [
+        "caption-styles.md",
+        "platform-specs.md",
+        "remotion-patterns.md",
+        "scoring-rubric.md"
+      ],
+      "rtl_warning": "Use word-level HarfBuzz Arabic captions only — never split Arabic characters.",
+      "license": "MIT"
+    },
+    "14_openmontage": {
+      "isolation_policy": "STRICT_EXTERNAL_ONLY (AGPL-3.0 — NEVER copy code into FIKRA-STUDIO core)",
+      "agent_skills_count": 92,
+      "music_excluded_skills": [
+        "acestep",
+        "lyria",
+        "music",
+        "music-to-video"
+      ],
+      "safe_skills": [
+        "3d-asset-generation",
+        "agents",
+        "ai-video-gen",
+        "atlas-cloud",
+        "avatar-video",
+        "azure-speech-to-text",
+        "azure-text-to-speech",
+        "beautiful-mermaid",
+        "bfl-api",
+        "canvas-procedural-animation",
+        "character-animation-qa",
+        "character-rigging",
+        "comfyui",
+        "create-video",
+        "d3-viz",
+        "dashscope",
+        "doubao-tts",
+        "elevenlabs",
+        "faceswap",
+        "ffmpeg",
+        "fish-audio-tts",
+        "flux-best-practices",
+        "framer-motion",
+        "gemini-omni",
+        "grok-media",
+        "gsap-core",
+        "gsap-frameworks",
+        "gsap-performance",
+        "gsap-plugins",
+        "gsap-react",
+        "gsap-scrolltrigger",
+        "gsap-timeline",
+        "gsap-utils",
+        "heygen",
+        "hyperframes",
+        "hyperframes-animation",
+        "hyperframes-cli",
+        "hyperframes-core",
+        "hyperframes-creative",
+        "hyperframes-media",
+        "hyperframes-registry",
+        "kling-official",
+        "lottie-bodymovin",
+        "ltx2",
+        "manim-composer",
+        "manimce-best-practices",
+        "manimgl-best-practices",
+        "media-use",
+        "minimax-h3",
+        "motion-graphics",
+        "pika-h3-flex",
+        "playwright-recording",
+        "pose-library-design",
+        "provider-model-refresh",
+        "provider-refresh-oct23",
+        "remotion",
+        "remotion-best-practices",
+        "remotion-to-hyperframes",
+        "seedance-2-0",
+        "seedance-2-5",
+        "setup-api-key",
+        "sound-effects",
+        "speech-to-text",
+        "svg-character-animation",
+        "synthetic-screen-recording",
+        "tailwind-design-system",
+        "text-to-speech",
+        "threejs-animation",
+        "threejs-fundamentals",
+        "threejs-geometry",
+        "threejs-interaction",
+        "threejs-lighting",
+        "threejs-loaders",
+        "threejs-materials",
+        "threejs-postprocessing",
+        "threejs-shaders",
+        "threejs-textures",
+        "threejs-world-generation",
+        "vercel-composition-patterns",
+        "vercel-react-best-practices",
+        "video-download",
+        "video-edit",
+        "video-toolkit",
+        "video-translate",
+        "video-understand",
+        "visual-style",
+        "web-design-guidelines",
+        "website-to-video"
+      ],
+      "license": "AGPL-3.0"
+    }
+  }
+}

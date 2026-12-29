@@ -29,6 +29,7 @@ Use `SYSTEM_MANIFEST.json` and `python3 -m fikra_v3 context --mode <MODE>` inste
 - **Logo Animations (17):** `04_LOGO_ANIMATION_LIBRARY/LOGO_REGISTRY.csv` & `04_LOGO_ANIMATION_LIBRARY/LOGO_ANIMATION_INDEX.md`
 - **Prompt Templates:** `06_PROMPT_LIBRARY/`
 - **Unified Asset Registry & Knowledge Graph:** `09_ASSET_AND_RIGHTS_REGISTRY/ASSET_REGISTRY.json`, `ASSET_REGISTRY.csv`, `ASSET_REGISTRY.sqlite`, `KNOWLEDGE_GRAPH.json`
+- **14 Verified Open-Source Tools (Ikhtiar Dhaki Integration):** `catalog/REEL_14_TOOLS_REGISTRY.json`, `catalog/REEL_14_TOOLS_DEEP_INVENTORY.json`, `01_SYSTEM_CORE/TOOLS_14_ROUTING_MAP.md`, `scripts/fikra_tools_router.py`, `scripts/install_14_tools.sh`, `references/MUSE_CODE_14_TOOLS_PROMPT.md` *(external clones live in `~/fikra-tools-14/` — `14_openmontage` is `AGPL-3.0` isolated; zero music & RTL rules always enforced)*
 - **Production Engines:** `08_PROJECT_ASSETS/CODE_AND_SCRIPTS/MOTALIM_REMOTION_VIDEO_TEMPLATE/`, `HYPERFRAMES_HTML_VIDEO_TEMPLATE/`, `MOTALIM_PYTHON_SCRIPTS/`
 - **V3.0 Executable CLI & Modules:** `fikra_v3/`
 

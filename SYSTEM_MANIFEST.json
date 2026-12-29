@@ -125,5 +125,31 @@
       "render_gsap": "scripts/fikra_render_gsap.py",
       "director_prompt_builder": "scripts/fikra_director_prompt_builder.py"
     }
+  },
+  "reel_14_tools_integration": {
+    "source_reel": "https://www.facebook.com/reel/2235782253714567",
+    "audit_date": "2026-12-29",
+    "registry": "catalog/REEL_14_TOOLS_REGISTRY.json",
+    "deep_inventory": "catalog/REEL_14_TOOLS_DEEP_INVENTORY.json",
+    "routing_map": "01_SYSTEM_CORE/TOOLS_14_ROUTING_MAP.md",
+    "audit_doc": "references/IKHTIAR_DHAKI_14_TOOLS_AUDIT.md",
+    "muse_prompt": "references/MUSE_CODE_14_TOOLS_PROMPT.md",
+    "installer_script": "scripts/install_14_tools.sh",
+    "router_cli": "scripts/fikra_tools_router.py",
+    "counts": {
+      "tools": 14,
+      "shotcraft_cards": 124,
+      "openmotion_safe_skills": 414,
+      "openmontage_safe_skills": 88,
+      "youtube_agent_skills": 11,
+      "instagram_agent_skills": 13,
+      "remotion_skills": 14,
+      "herk_edit_kit_skills": 15
+    },
+    "guardrails": {
+      "agpl_isolation": ["14_openmontage"],
+      "zero_music_enforced": true,
+      "paywall_bypass_forbidden": true
+    }
   }
 }
