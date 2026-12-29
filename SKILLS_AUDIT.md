@@ -21,3 +21,11 @@
 - **Unverified community forks & <100-install skills** (e.g., third-party mirrors or unmaintained forks): Rejected per Security Audit policy.
 - **Overlapping duplicate skills** (e.g., installing both `obra/superpowers` debugging and `mattpocock/skills` diagnosing-bugs): Rejected to avoid trigger collision across agents.
 - **Community HyperFrames skills** (`heygen-com/hyperframes-community-skills`): Excluded from default set because upstream explicitly notes they are uncurated and can execute arbitrary shell/network actions.
+
+## 2026-12-29 Live GitHub Audit — 14-Tool Content Pack (`~/fikra-tools-14/`)
+All 14 repositories referenced in the Ikhtiar Dhaki reel (`https://www.facebook.com/reel/2235782253714567`) were live-verified via GitHub API, shallow-cloned outside git history (`3.7 GB`), and audited for `SKILL.md`, `LICENSE`, env keys, and FIKRA safety rules:
+- **Machine-Readable Registry & Deep Inventory:** [`catalog/REEL_14_TOOLS_REGISTRY.json`](catalog/REEL_14_TOOLS_REGISTRY.json) & [`catalog/REEL_14_TOOLS_DEEP_INVENTORY.json`](catalog/REEL_14_TOOLS_DEEP_INVENTORY.json)
+- **Mode Routing & Hard Exclusions:** [`01_SYSTEM_CORE/TOOLS_14_ROUTING_MAP.md`](01_SYSTEM_CORE/TOOLS_14_ROUTING_MAP.md)
+- **CLI Router & Safe Installer:** `python3 scripts/fikra_tools_router.py --summary` · `bash scripts/install_14_tools.sh --p0-only`
+- **Hard Safety Exclusions:** `14_openmontage` (`AGPL-3.0`) kept strictly external; all BGM/music skills/flags excluded (`--music`, `ai-music-album`, `venice-audio-music`, `music-sourcing-and-license.md`, `acestep`, `lyria`, `music`, `music-to-video`); paywall-bypass notes in `04_anything-to-notebooklm` strictly forbidden.
+

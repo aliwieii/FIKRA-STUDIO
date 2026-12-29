@@ -87,3 +87,11 @@ ls -lh catalog/FIKRA_VAULT_DEEP_INDEX.json catalog/FIKRA_VAULT_GUIDE.md
 - **خط عربي أصيل:** `Aref Ruqaa` / `Reem Kufi` / `Rakkas` + `Tajawal`
 - **ترجمات وواجهات نظيفة:** `Fustat` + `Zain` / `Beiruti`
 
+## 6. حزمة الـ 14 أداة مفتوحة المصدر (Muse Code CLI + Gemini)
+- **التثبيت المعزول:** `bash scripts/install_14_tools.sh` (أو `--lite` / `--p0-only`) داخل `~/fikra-tools-14/`
+- **توجيه الأدوات حسب الوضع:** `python3 scripts/fikra_tools_router.py --mode <MODE>` أو `--verify-local`
+- **برومبت التثبيت الجاهز لـ Muse:** [`references/MUSE_CODE_14_TOOLS_PROMPT.md`](references/MUSE_CODE_14_TOOLS_PROMPT.md)
+- **خريطة الأوضاع والمحظورات:** [`01_SYSTEM_CORE/TOOLS_14_ROUTING_MAP.md`](01_SYSTEM_CORE/TOOLS_14_ROUTING_MAP.md)
+- **تنبيهات صارمة:** `14_openmontage` (`AGPL-3.0`) معزول خارج المستودع · تعطيل جميع خيارات الموسيقى/BGM · ممنوع تقطيع الحروف العربية `RTL`.
+
+
