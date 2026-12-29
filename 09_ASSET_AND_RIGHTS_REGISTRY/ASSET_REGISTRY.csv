@@ -342,7 +342,7 @@ AST-0340,10_QA_AND_TESTING/PRODUCTION_VERIFICATION_GATE_V2.md,PRODUCTION_VERIFIC
 AST-0341,10_QA_AND_TESTING/QA_SYSTEM.md,QA_SYSTEM.md,.md,1346,7fb559040531383549a28989d3ba999553ffeafe3c413debce7f2d7ed52e6b3b,governance_qa,audit_and_registry,Internal/Governance,,,,True
 AST-0342,10_QA_AND_TESTING/REGRESSION_REPORT.md,REGRESSION_REPORT.md,.md,818,3fbdf016c7898721f50a2f9c8a6ef1a26c570404d9edd266f7708856ac6dab15,governance_qa,audit_and_registry,Internal/Governance,,,,True
 AST-0343,10_QA_AND_TESTING/TEST_PLAN.md,TEST_PLAN.md,.md,3070,86a69e44a52df503e78bf19cb8d17dddc220933166d0a70c76d6f96f046081dd,governance_qa,audit_and_registry,Internal/Governance,,,,True
-AST-0344,10_QA_AND_TESTING/TEST_RESULTS.md,TEST_RESULTS.md,.md,1210,0925c6c773a14e7849be7b786dc6d58b15da9a2eb33ce665a450fe24a1bdb6a2,governance_qa,audit_and_registry,Internal/Governance,,,,True
+AST-0344,10_QA_AND_TESTING/TEST_RESULTS.md,TEST_RESULTS.md,.md,1210,a444055cb4e6e6e7e11b228c78af60d8f5458a6b58006e03d8046c78a6c4c7cd,governance_qa,audit_and_registry,Internal/Governance,,,,True
 AST-0345,10_QA_AND_TESTING/TEST_STRATEGY.md,TEST_STRATEGY.md,.md,2371,6e8b13cc6f363a94dcc99c9f9ff35260fe0d406df14ce8459afa3fbfc90ce7e4,governance_qa,audit_and_registry,Internal/Governance,,,,True
 AST-0346,10_QA_AND_TESTING/V2_FORENSIC_QA_REPORT.md,V2_FORENSIC_QA_REPORT.md,.md,1102,bc3ef61ed25212e0394cb39058497f57de6f272843faf51aafa0bfa138082f3c,governance_qa,audit_and_registry,Internal/Governance,,,,True
 AST-0347,10_QA_AND_TESTING/V36_BASELINE_AUDIT.md,V36_BASELINE_AUDIT.md,.md,2307,f1bf4672db17036a39d1ec74d9a6f78c94ffc9bfc37431bc6dd9add54d047865,governance_qa,audit_and_registry,Internal/Governance,,,,True
@@ -354,7 +354,7 @@ AST-0352,11_VERSIONING_AND_DOCUMENTATION/MIGRATION_REPORT.md,MIGRATION_REPORT.md
 AST-0353,99_SOURCE_ORIGINALS/ORIGINAL_SOURCE_01/SOURCE_01_MANIFEST.md,SOURCE_01_MANIFEST.md,.md,1043,b48a3710797329ca4ec71b90654e9eea4fb14252712acda495d7df5beeb1075b,source_originals,immutable_source,Original-Source,,,,True
 AST-0354,99_SOURCE_ORIGINALS/ORIGINAL_SOURCE_02/SOURCE_02_MANIFEST.md,SOURCE_02_MANIFEST.md,.md,1156,6a036d16607478034e0c45326aec48a6668acbf11ea20f0b9b17555b498d46ab,source_originals,immutable_source,Original-Source,,,,True
 AST-0355,ACTIVATION_PROMPT.md,ACTIVATION_PROMPT.md,.md,6026,f496b4fe6dfc6f025b628b1eabc0ce94d9955cad96956b28f4556e8fef224811,root_documentation,agent_entrypoint,Internal/Open-Source,,,,True
-AST-0356,AGENTS.md,AGENTS.md,.md,4540,8e27ac6295a8d08cca1e0e1abec075ac0efed218678c31343baa7a251bafd2af,root_documentation,agent_entrypoint,Internal/Open-Source,,,,True
+AST-0356,AGENTS.md,AGENTS.md,.md,4540,baadeb0a2cae9fcf756f9368b42ff55fc54683f63db457edb150719c44904951,root_documentation,agent_entrypoint,Internal/Open-Source,,,,True
 AST-0357,AGENT_ONBOARDING_GUIDE.md,AGENT_ONBOARDING_GUIDE.md,.md,2618,7f76a086920902277e717339f38587b5e7ca40c26bd4912cf92f0d1fc5f3b29c,root_documentation,agent_entrypoint,Internal/Open-Source,,,,True
 AST-0358,ARCHITECTURE.md,ARCHITECTURE.md,.md,5916,e22df521d1a2aadfc171e52364de83816019181557f215b3443c00ce47992340,root_documentation,agent_entrypoint,Internal/Open-Source,,,,True
 AST-0359,CHANGELOG.md,CHANGELOG.md,.md,13807,bcdb1122217c7ed8da2743e8bbb86a45f8acbfe916af97081da629d852bec6f9,root_documentation,agent_entrypoint,Internal/Open-Source,,,,True
@@ -369,13 +369,13 @@ AST-0367,FIKRA_STYLE_NAMING_MAP.md,FIKRA_STYLE_NAMING_MAP.md,.md,6445,8eac6b21e8
 AST-0368,GEMINI.md,GEMINI.md,.md,684,a297a95c117c5dc52f80df21fa2b32006c70a71cadda2236f2e8763eced646c0,root_documentation,agent_entrypoint,Internal/Open-Source,,,,True
 AST-0369,ISSUES_REGISTER.md,ISSUES_REGISTER.md,.md,12664,6678769f0d8dacd4adef1d13ca517a25d24b3638c94877ae125985610ddb30bb,root_documentation,agent_entrypoint,Internal/Open-Source,,,,True
 AST-0370,MIGRATION_MAP.md,MIGRATION_MAP.md,.md,2020,9c299391bf184d014079db6d25a0fb3571dcb814ce8bfce35f222fce6bcd7e2b,root_documentation,agent_entrypoint,Internal/Open-Source,,,,True
-AST-0371,MUSE_V51_DIRECTOR_MANUAL.md,MUSE_V51_DIRECTOR_MANUAL.md,.md,5764,30f8b61cb8449fd4abb3278645a67400869ba5135086e54f72d758f8670e7e3d,root_documentation,agent_entrypoint,Internal/Open-Source,,,,True
+AST-0371,MUSE_V51_DIRECTOR_MANUAL.md,MUSE_V51_DIRECTOR_MANUAL.md,.md,5764,8184d75c389034af1a7e8d240f177c0f450b8f1ecf6b1dcf4dced78bc804fbeb,root_documentation,agent_entrypoint,Internal/Open-Source,,,,True
 AST-0372,PROJECT_MAP.md,PROJECT_MAP.md,.md,3243,8f69764514e240661d5df7519cfc58196e0471b05537f944f5fcccefa01249ea,root_documentation,agent_entrypoint,Internal/Open-Source,,,,True
 AST-0373,README.md,README.md,.md,3933,8a616e8416b609e775bc707386ec87fbeaa82bee676d02386542599c00274bc4,root_documentation,agent_entrypoint,Internal/Open-Source,,,,True
 AST-0374,REGRESSION_REPORT.md,REGRESSION_REPORT.md,.md,818,3fbdf016c7898721f50a2f9c8a6ef1a26c570404d9edd266f7708856ac6dab15,root_documentation,agent_entrypoint,Internal/Open-Source,,,,True
 AST-0375,SECURITY.md,SECURITY.md,.md,547,f42d8208205d4c501261f9b844ae6c1476b69002fcfbd0fa57948a094137c29f,root_documentation,agent_entrypoint,Internal/Open-Source,,,,True
 AST-0376,SKILL.md,SKILL.md,.md,20677,219fb3fca5e1a8d01372e38a5d044c18c3ff7b16f0eb10478598db8d0364eb0c,root_documentation,agent_entrypoint,Internal/Open-Source,,,,True
-AST-0377,SKILLS_AUDIT.md,SKILLS_AUDIT.md,.md,4955,6fd65deb7909e8fde5503e0c2e3f6a245ea3bbf50d2521b03b7e0ff3f9d7ebb2,root_documentation,agent_entrypoint,Internal/Open-Source,,,,True
+AST-0377,SKILLS_AUDIT.md,SKILLS_AUDIT.md,.md,4955,1f346d55dcf0478f8e71f3f54de8101c1ba61df9eeb9743dabff28f68a8b68ee,root_documentation,agent_entrypoint,Internal/Open-Source,,,,True
 AST-0378,TEST_RESULTS.md,TEST_RESULTS.md,.md,4065,ac2838f4b27e645f949ee85cdc36abba03b8c6578a6826b12508e6cfb61a1dc1,root_documentation,agent_entrypoint,Internal/Open-Source,,,,True
 AST-0379,TEST_STRATEGY.md,TEST_STRATEGY.md,.md,2068,1fb86a33be9580a7a4e66d5d37afdfb91e0dadc103a4a6dd8d91dc84477f5a7c,root_documentation,agent_entrypoint,Internal/Open-Source,,,,True
 AST-0380,V3_6_MIGRATION_AND_COMPATIBILITY.md,V3_6_MIGRATION_AND_COMPATIBILITY.md,.md,768,ac8950ca2b22ed64f04e4f327e464addbfabcdb99e66bc5154ec4b17a0feb1d4,root_documentation,agent_entrypoint,Internal/Open-Source,,,,True
@@ -425,10 +425,10 @@ AST-0423,references/DRIVE_ASSET_INDEX_LINKS.json,DRIVE_ASSET_INDEX_LINKS.json,.j
 AST-0424,references/V50_ASSETS_AND_SMOOTHNESS_CONSTITUTION.md,V50_ASSETS_AND_SMOOTHNESS_CONSTITUTION.md,.md,8346,f7a69826141253ac8c27ac8dd776b8826a4fa2977cf8bdfcc09b268cd0c828f3,root_documentation,agent_entrypoint,Internal/Open-Source,,,,True
 AST-0425,scripts/blender_hero_asset.py,blender_hero_asset.py,.py,8716,0d530b568c4e234a5b1e0cd6f92df30630fb36e36e5dc920a8806c1a65ec1878,root_documentation,agent_entrypoint,Internal/Open-Source,,,,True
 AST-0426,scripts/fikra_align_voice.py,fikra_align_voice.py,.py,3559,41ef95a1532c39b143abeab42633f8b791aa7a4a137216cbb23add54bec02c8a,root_documentation,agent_entrypoint,Internal/Open-Source,,,,True
-AST-0427,scripts/fikra_check_mix.py,fikra_check_mix.py,.py,4934,96da414340d880376d136a5978eef58626fab562d68b4ec65bf1cc79defb920f,root_documentation,agent_entrypoint,Internal/Open-Source,,,,True
+AST-0427,scripts/fikra_check_mix.py,fikra_check_mix.py,.py,4934,1d59eac8dc17625ed466b33e3a8d302f56ae5f2f51f47f508f6dcfc6bc08d130,root_documentation,agent_entrypoint,Internal/Open-Source,,,,True
 AST-0428,scripts/fikra_check_pace.py,fikra_check_pace.py,.py,5089,c50139adf085910d8cc5582dbbca350a400f55a023dbca09fc2d91a0cf83e897,root_documentation,agent_entrypoint,Internal/Open-Source,,,,True
 AST-0429,scripts/fikra_director_prompt_builder.py,fikra_director_prompt_builder.py,.py,12901,e6ff239fdd98d8ccaadf2c6536c2746c6876b5b1b3403e2e299d39467cd079da,root_documentation,agent_entrypoint,Internal/Open-Source,,,,True
-AST-0430,scripts/fikra_render_gsap.py,fikra_render_gsap.py,.py,4733,80574b741e4aaf57280b93ce72e1bbbe64180974f0cab07eaa8bf3577344e460,root_documentation,agent_entrypoint,Internal/Open-Source,,,,True
+AST-0430,scripts/fikra_render_gsap.py,fikra_render_gsap.py,.py,4733,98560db21dd39bcd2e10230a7dd9d64f95d162a0e0d47a8ce1acb4b3845810ea,root_documentation,agent_entrypoint,Internal/Open-Source,,,,True
 AST-0431,scripts/fikra_vault_deep_indexer.py,fikra_vault_deep_indexer.py,.py,27880,1ad8a466751d7d13c93b395bfbb68f65ef49f7d9c7fa6d22b42cd8ef6cc3b34e,root_documentation,agent_entrypoint,Internal/Open-Source,,,,True
 AST-0432,scripts/fikra_visual_qa_inspector.py,fikra_visual_qa_inspector.py,.py,12792,0effe4e45c507b3f0725bcccfbcea6bba605ac6ed49dd9d4191afed34f4cf24d,root_documentation,agent_entrypoint,Internal/Open-Source,,,,True
 AST-0433,scripts/qa_contact_sheet.py,qa_contact_sheet.py,.py,7938,bd27032ef15410faea70b5c7b61ff31fe6c6f522768b426c2d1767213d1d6fb4,root_documentation,agent_entrypoint,Internal/Open-Source,,,,True
